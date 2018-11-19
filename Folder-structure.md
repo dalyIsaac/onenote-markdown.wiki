@@ -26,4 +26,4 @@ In general, the folder structure inside `src` should be as follows:
     ...
 ```
 
-Items can be moved out of files if there is a large contingent of items relating to a similiar idea. For example, the `INode` interface and the associated `get` and `update` functions were moved into their own `node.ts` file from the `model.ts` file.
+Items can be moved out of files if there is a large contingent of items relating to a similiar idea. For example, the `rotate` functions were moved into `src/page/tree/rotate.ts` from `src/page/model.ts`.

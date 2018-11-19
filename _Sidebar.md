@@ -1,5 +1,7 @@
 [Style Guide](Style-Guide)
 
+[Folder Structure](Folder-Structure)
+
 ## State
 
 [Overview](State)
