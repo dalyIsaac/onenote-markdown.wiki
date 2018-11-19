@@ -3,6 +3,7 @@ The contents for a page is stored in an object containing a piece table. The imp
 Each object contains:
 
 - a list of buffers
+- the newline format (e.g. CRLF or LF, as a list of the Unicode values)
 - a list of nodes
 - the index of the root node
 
