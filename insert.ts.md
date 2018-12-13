@@ -77,6 +77,32 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
+#### 2.2.1 Test
+
+**Tree**:
+
+![2.2.1 test initial tree](insert.ts-images/2.2.1-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d`
+
+**Max buffer length**: 5
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert "b" at offset `1`**.
+
+**Resulting tree**:
+
+![2.2.1 test resulting final tree](insert.ts-images/2.2.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d`
+1. `"e f _ _ _"`
+
 ### 2.3 Scenario 3 - insertion at the end of a node
 
 **Offset**: the desired offset is `node's offset + length + 1`.  
