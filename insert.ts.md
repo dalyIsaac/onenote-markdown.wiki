@@ -2,17 +2,17 @@ This module provides functions and an interface definition for inserting string 
 
 Inserting content into a page entails creating and modifying a page's piece table. The souce code for inserting nodes is based on both the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer) and [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
 
-# 1. Insertion model
+# Insertion model
 
-## 1.1 Inserting nodes
+## 1 Inserting nodes
 
 Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions.
 
-## 1.2 Inserting content
+## 2 Inserting content
 
 The implementation for inserting content relies on a custom model. There are eight scenarios for insertion.
 
-### 1.2.1 Scenario 1 - insertion at the end of the previously inserted into node
+### 2.1 Scenario 1 - insertion at the end of the previously inserted into node
 
 ```TypeScript
 export interface PageContent {
@@ -41,7 +41,32 @@ Operations performed:
 - **Append** to the previous node
 - **Append** to the last buffer
 
-### 1.2.2 Scenario 2 - insertion at the end of the previous inserted into node
+#### 2.1.1 Test
+
+**Tree**:
+
+![2.1.1 test initial tree](insert.ts-images/2.1.1-tree.svg)
+
+**Buffers**:
+
+0. `"a _ _ _ _ _ _ _"`
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert "b" at offset `1`**.
+
+**Resulting tree**:
+
+![2.1.1 test resulting final tree](insert.ts-images/2.1.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b _ _ _ _ _ _"`
+
+### 2.2 Scenario 2 - insertion at the end of the previous inserted into node
 
 **Offset**: the desired offset is the `previous node's offset + length + 1`.  
 **Buffer size**: the new content _**cannot**_ fit inside the last buffer.  
@@ -52,7 +77,7 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
-### 1.2.3 Scenario 3 - insertion at the end of a node
+### 2.3 Scenario 3 - insertion at the end of a node
 
 **Offset**: the desired offset is `node's offset + length + 1`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -63,7 +88,7 @@ Operations performed:
 - **Append** to the previous node
 - **Append** to the last buffer
 
-### 1.2.4 Scenario 4 - insertion at the end of the previous inserted into node
+### 2.4 Scenario 4 - insertion at the end of the previous inserted into node
 
 Option 1:
 
@@ -82,7 +107,7 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
-### 1.2.5 Scenario 5 - insertion at the start of the content
+### 2.5 Scenario 5 - insertion at the start of the content
 
 **Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -93,7 +118,7 @@ Operations performed:
 - **Create** a new node
 - **Append** to the last buffer
 
-### 1.2.6 Scenario 6 - insertion at the start of the content
+### 2.6 Scenario 6 - insertion at the start of the content
 
 Option 1:
 
@@ -112,7 +137,7 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
-### 1.2.7 Scenario 7 - insertion inside a node
+### 2.7 Scenario 7 - insertion inside a node
 
 **Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -126,12 +151,13 @@ Operations performed:
 
 Steps:
 
-1. Get the second section of the original node.
-2. Remove the second section of the original node.
-3. Insert the second half of the original node into the tree/piece table.
-4. Insert the new content into the tree/piece table.
+Get the second section of the original node.
 
-### 1.2.8 Scenario 8 - insertion inside a node
+1. Remove the second section of the original node.
+2. Insert the second half of the original node into the tree/piece table.
+3. Insert the new content into the tree/piece table.
+
+### 2.8 Scenario 8 - insertion inside a node
 
 Option 1:
 
@@ -151,7 +177,8 @@ Option 2:
 
 Steps:
 
-1. Get the second section of the original node.
+Get the second section of the original node.
+
 2. Remove the second section of the original node.
 3. Insert the second half of the original node into the tree/piece table.
 4. Insert the new content into the tree/piece table.
