@@ -10,10 +10,18 @@ Note: The tests contain the full metadata for the nodes. Node numbers are also c
 
 #### 1.1.1 One node case
 
-![Left rotate - one node](rotate-ts-images/left-one-node.svg)
+![Left rotate - one node tree](rotate-ts-images/left-one-node.svg)
+
+#### 1.1.2 Simple case
+
+![Left rotate - simple tree](rotate-ts-images/left-simple-tree.svg)
 
 ### 1.2 Right rotate
 
 #### 1.2.1 One node case
 
-![Right rotate - one node](rotate-ts-images/right-one-node.svg)
+![Right rotate - one node tree](rotate-ts-images/right-one-node.svg)
+
+#### 1.2.2 Simple case
+
+![Right rotate - simple tree](rotate-ts-images/right-simple-tree.svg)
