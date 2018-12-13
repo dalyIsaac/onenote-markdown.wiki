@@ -2,12 +2,18 @@ As stated in [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.fi
 
 This module provides the `leftRotate` and `rightRotate` functions.
 
-## Tests
+## 1. Tests
 
 Note: The tests contain the full metadata for the nodes. Node numbers are also contained within the `buffer` property, as the `buffers` array is not being used in these tests.
 
-### Left rotate
+### 1.1 Left rotate
 
-#### One node case
+#### 1.1.1 One node case
 
 ![Left rotate - one node](rotate-ts-images/left-one-node.svg)
+
+### 1.2 Right rotate
+
+#### 1.2.1 One node case
+
+![Right rotate - one node](rotate-ts-images/right-one-node.svg)
