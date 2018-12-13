@@ -1,15 +1,17 @@
-[Style Guide](Style-Guide)
+[Home](Home)
 
-[Folder Structure](Folder-Structure)
+**General**
 
-## State
+- [Style Guide](Style-Guide)
+- [Folder Structure](Folder-Structure)
 
-[Overview](State)
+**State**
 
-- [Page](Page)
+[State Overview](State)
 
-## Tests
-
-### ./page
-
-- [reducer.ts](Page-Reducer-test)
+- [Page](page)
+  - [tree/createNewPage.ts](createNewPage-ts)
+  - [tree/rotate.ts](rotate-ts)
+  - [tree/tree.ts](tree-ts)
+  - [tree/insert.ts](insert-ts)
+  - [tree/delete.ts](delete-ts)

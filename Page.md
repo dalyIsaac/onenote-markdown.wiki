@@ -7,4 +7,4 @@ Each object contains:
 - a list of nodes
 - the index of the root node
 
-Like the vscode implementation, a red-black tree is used to store the nodes. However, each node stores the _index_ of each node in the `nodes` property of each `IPagePieceTable`.
+Like the vscode implementation, a red-black tree is used to store the nodes. However, each node stores the _index_ of each node in the `nodes` property of each `PageContent`.
