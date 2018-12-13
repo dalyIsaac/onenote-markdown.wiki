@@ -30,6 +30,6 @@ Note: The tests contain the full metadata for the nodes. Node numbers are also c
 
 ![Right rotate - simple tree](rotate.ts-images/right-simple-tree.svg)
 
-### 1.3 Complex case
+### 2.3 Complex case
 
 ![Right rotate - complex tree](rotate.ts-images/right-complex-tree.svg)
