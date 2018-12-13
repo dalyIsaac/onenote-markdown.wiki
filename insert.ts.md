@@ -92,7 +92,7 @@ Operations performed:
 `previouslyInsertedNodeIndex: 0`  
 `previouslyInsertedNodeOffset: 0`
 
-**Insert "b" at offset `1`**.
+**Insert "ef" at offset `5`**.
 
 **Resulting tree**:
 
