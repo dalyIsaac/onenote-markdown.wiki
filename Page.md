@@ -1,4 +1,4 @@
-The contents for a page is stored in an object containing a piece table. The implementation of the piece table is based on the source code and this [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation) from the Visual Studio Code team.
+The contents for a page is stored in an object containing a piece table. The implementation of the piece table is based on the [Visual Studio Code source code](http://github.com/microsoft/vscode), this [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation) from the Visual Studio Code team, and [Data Structures for Text Sequences by Charles Crowley](https://www.cs.unm.edu/~crowley/papers/sds.pdf).
 
 Each object contains:
 
@@ -7,4 +7,4 @@ Each object contains:
 - a list of nodes
 - the index of the root node
 
-Like the vscode implementation, a red-black tree is used to store the nodes. However, each node stores the _index_ of each node in the `nodes` property of each `PageContent`.
+Like the vscode implementation, a red-black tree is used to store the nodes to improve inserting, deleting, and finding nodes - for the specifics read their [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation#_finding-a-new-text-buffer-implementation).
