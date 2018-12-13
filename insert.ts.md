@@ -1,3 +1,157 @@
 This module provides functions and an interface definition for inserting string content into a page.
 
 Inserting content into a page entails creating and modifying a page's piece table. The souce code for inserting nodes is based on both the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer) and [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
+
+# 1. Insertion model
+
+## 1.1 Inserting nodes
+
+Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions.
+
+## 1.2 Inserting content
+
+The implementation for inserting content relies on a custom model. There are eight scenarios for insertion.
+
+### 1.2.1 Scenario 1 - insertion at the end of the previously inserted into node
+
+```TypeScript
+export interface PageContent {
+  ...
+  /**
+   * The index of the last node which had content inserted into it.
+   * `null` if another operation which wasn't an insert was performed.
+   */
+  previouslyInsertedNodeIndex: number | null;
+
+  /**
+   * The logical offset of the last node which had content inserted into it.
+   * `null` if another operation which wasn't an insert was performed.
+   */
+  previouslyInsertedNodeOffset: number | null;
+  ...
+}
+```
+
+**Offset**: the desired offset is the `previous node's offset + length + 1`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Operations performed:
+
+- **Append** to the previous node
+- **Append** to the last buffer
+
+### 1.2.2 Scenario 2 - insertion at the end of the previous inserted into node
+
+**Offset**: the desired offset is the `previous node's offset + length + 1`.  
+**Buffer size**: the new content _**cannot**_ fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Operations performed:
+
+- **Create** a new node
+- **Create** a new buffer
+
+### 1.2.3 Scenario 3 - insertion at the end of a node
+
+**Offset**: the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Operations performed:
+
+- **Append** to the previous node
+- **Append** to the last buffer
+
+### 1.2.4 Scenario 4 - insertion at the end of the previous inserted into node
+
+Option 1:
+
+**Offset**: the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content _**cannot**_ fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Option 2:
+
+**Offset**: the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer _**cannot be appended to.**_
+
+Operations performed:
+
+- **Create** a new node
+- **Create** a new buffer
+
+### 1.2.5 Scenario 5 - insertion at the start of the content
+
+**Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Operations performed:
+
+- **Create** a new node
+- **Append** to the last buffer
+
+### 1.2.6 Scenario 6 - insertion at the start of the content
+
+Option 1:
+
+**Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content _**cannot fit inside the last buffer.**_  
+**Buffer appendability**: the last buffer can be appended to.
+
+Option 2:
+
+**Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer _**cannot be appended to**_.
+
+Operations performed:
+
+- **Create** a new node
+- **Create** a new buffer
+
+### 1.2.7 Scenario 7 - insertion inside a node
+
+**Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Operations performed:
+
+- **Split** the node into two
+- **Create** a new node
+- **Append** to the previous buffer
+
+Steps:
+
+1. Get the second section of the original node.
+2. Remove the second section of the original node.
+3. Insert the second half of the original node into the tree/piece table.
+4. Insert the new content into the tree/piece table.
+
+### 1.2.8 Scenario 8 - insertion inside a node
+
+Option 1:
+
+**Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
+**Buffer size**: the new content _**cannot fit inside the last buffer**_.  
+**Buffer appendability**: the last buffer can be appended to.
+
+Option 2:
+
+**Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
+**Buffer size**: the new content can fit inside the last buffer.  
+**Buffer appendability**: the last buffer _**cannot be appended to**_.
+
+- **Split** the node into two
+- **Create** a new node
+- **Create** a new buffer
+
+Steps:
+
+1. Get the second section of the original node.
+2. Remove the second section of the original node.
+3. Insert the second half of the original node into the tree/piece table.
+4. Insert the new content into the tree/piece table.
