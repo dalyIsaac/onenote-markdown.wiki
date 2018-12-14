@@ -418,3 +418,29 @@ Get the second section of the original node.
 1. Remove the second section of the original node.
 2. Insert the second half of the original node into the tree/piece table.
 3. Insert the new content into the tree/piece table.
+
+#### 2.8.1 Test 1
+
+**Tree**:
+
+![2.8.1 test initial tree](insert.ts-images/2.8.1-tree.svg)
+
+**Buffers**:
+
+1. `"a b c \n d e f g h _ _ _ _ _ _ _"`
+
+**Max buffer length**: 16
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"ij\nkl\nmn"` at offset 8.**
+
+**Resulting tree**:
+
+![2.8.1 test resulting final tree](insert.ts-images/2.8.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d e f g h _ _ _ _ _ _ _"`
+1. `"i j \n k l \n m n _ _ _ _ _ _ _ _"`
