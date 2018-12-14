@@ -57,7 +57,7 @@ Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https
 
 ## 1.3 The inserted node is the root
 
-![The inserted node is the root](insert.ts-images/1.3-1.3-insert-root.svg)
+![The inserted node is the root](insert.ts-images/1.3-insert-root.svg)
 
 ## 2 Inserting content
 
