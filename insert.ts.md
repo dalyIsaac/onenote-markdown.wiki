@@ -13,6 +13,10 @@ Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https
 
 ### 1.1 Red uncle cases
 
+1. Change color of `p` and `u` as `Color.Black`.
+2. Change color of `g` as `Color.Red`.
+3. Recur for `g`.
+
 #### 1.1.1 Right red uncle case
 
 ![Right red uncle case](insert.ts-images/1.1.1-right-red-uncle.svg)
@@ -20,6 +24,40 @@ Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https
 #### 1.1.2 Left red uncle case
 
 ![Left red uncle case](insert.ts-images/1.1.2-left-red-uncle.svg)
+
+### 1.2 Black uncle cases
+
+#### 1.2.1 Left left case
+
+1. Right rotate `g`
+2. Swap colors of `g` and `p`
+
+![Left left black uncle case](insert.ts-images/1.2.1-left-left.svg)
+
+#### 1.2.2 Left right case
+
+1. Left rotate `g`
+2. Apply left left case
+
+![Left right black uncle case](insert.ts-images/1.2.2-left-right.svg)
+
+#### 1.2.3 Right right case
+
+1. Left rotate `g`
+2. Swap colors of `g` and `p`
+
+![Right right black uncle case](insert.ts-images/1.2.3-right-right.svg)
+
+#### 1.2.4 Right left case
+
+1. Right rotate `p`
+2. Apply right right case
+
+![Right left black uncle case](insert.ts-images/1.2.4-right-left.svg)
+
+## 1.3 The inserted node is the root
+
+![The inserted node is the root](insert.ts-images/1.3-1.3-insert-root.svg)
 
 ## 2 Inserting content
 
@@ -62,7 +100,7 @@ Operations performed:
 
 **Buffers**:
 
-0. `"a _ _ _ _ _ _ _"`
+1. `"a _ _ _ _ _ _ _"`
 
 **Max buffer length**: 8
 
