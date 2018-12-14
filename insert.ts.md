@@ -203,7 +203,7 @@ Operations performed:
 `previouslyInsertedNodeIndex: 0`  
 `previouslyInsertedNodeOffset: 0`
 
-\*\*Insert `"ij\nkl"` at offset 2.
+**Insert `"ij\nkl"` at offset 2.**
 
 **Resulting tree**:
 
