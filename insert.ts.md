@@ -141,6 +141,33 @@ Operations performed:
 0. `"a b c \n d \_ \_ \_"` _readonly_
 1. `"e f g h i j \n k"`
 
+#### 2.3.2 Test 2
+
+**Tree**:
+
+![2.3.2 test initial tree](insert.ts-images/2.3.2-tree.svg)
+
+**Buffers**:
+
+0.  `"a b c \n d _ _ _"` _readonly_
+1.  `"e f g h _ _ _ _"`
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"ij\nk"` at offset 9**.
+
+**Resulting tree**:
+
+![2.3.2 test resulting final tree](insert.ts-images/2.3.2-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d \_ \_ \_"` _readonly_
+1. `"e f g h i j \n k"`
+
 ### 2.4 Scenario 4 - insertion at the end of the previous inserted into node
 
 Option 1:
