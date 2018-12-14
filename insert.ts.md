@@ -187,6 +187,34 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
+#### 2.4.1 Test 1
+
+**Tree**:
+
+![2.4.1 test initial tree](insert.ts-images/2.4.1-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f g h _ _ _ _"`
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+\*\*Insert `"ij\nkl"` at offset 2.
+
+**Resulting tree**:
+
+![2.4.1 test resulting final tree](insert.ts-images/2.4.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f g h _ _ _ _"`
+1. `"i j \n k l _ _ _"`
+
 ### 2.5 Scenario 5 - insertion at the start of the content
 
 **Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
