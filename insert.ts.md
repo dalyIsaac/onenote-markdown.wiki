@@ -324,6 +324,32 @@ Operations performed:
 0. `"a b c \n d e f _"`
 1. `"g h \n i j _ _ _"`
 
+#### 2.6.2 Test 2
+
+**Tree**
+
+![2.6.2 test initial tree](insert.ts-images/2.6.2-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d _ _"` _readonly_
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"ef"` at offset 0.**
+
+**Resulting tree**:
+
+![2.6.2 test resulting final tree](insert.ts-images/2.6.2-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f _ _ _ _ _ _"`
+
 ### 2.7 Scenario 7 - insertion inside a node
 
 **Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
