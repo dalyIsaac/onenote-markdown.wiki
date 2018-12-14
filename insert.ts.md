@@ -44,6 +44,11 @@ _Note: The trees shown below include the full set of metadata in the tests thems
 Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions. These tests ensure that all of the different cases for `fixInsert` are covered.
 Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https://www.geeksforgeeks.org/red-black-tree-set-2-insert/).
 
+`fixInsert` (or `insert-fix`) are used to restore the following properties of a red-black tree:
+
+- Property 2: **the root must be black** (this can occur when the inserted node is the root).
+- Property 4: **the inserted node's parent is red**
+
 ### 1.1 Red uncle cases
 
 1. Change color of `p` and `u` as `Color.Black`.
