@@ -252,6 +252,32 @@ Operations performed:
 - **Create** a new node
 - **Append** to the last buffer
 
+#### 2.5.1 Test 1
+
+**Tree**:
+
+![2.5.1 test initial tree](insert.ts-images/2.5.1-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d e f _"`
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"gh\nij"` at offset 0.**
+
+**Resulting tree**:
+
+![2.5.1 test resulting final tree](insert.ts-images/2.5.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f g h \n i j _"`
+
 ### 2.6 Scenario 6 - insertion at the start of the content
 
 Option 1:
