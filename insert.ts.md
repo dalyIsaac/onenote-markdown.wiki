@@ -17,6 +17,8 @@ Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https
 2. Change color of `g` as `Color.Red`.
 3. Recur for `g`.
 
+The node `4` is the newly inserted node.
+
 #### 1.1.1 Right red uncle case
 
 ![Right red uncle case](insert.ts-images/1.1.1-right-red-uncle.svg)
@@ -26,6 +28,8 @@ Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https
 ![Left red uncle case](insert.ts-images/1.1.2-left-red-uncle.svg)
 
 ### 1.2 Black uncle cases
+
+The node `x` is the newly inserted node.
 
 #### 1.2.1 Left left case
 
