@@ -41,7 +41,7 @@ _Note: The trees shown below include the full set of metadata in the tests thems
 
 ## 1 Inserting nodes
 
-Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions. The tests ensure that all of the different cases for `fixInsert` are covered.
+Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions. These tests ensure that all of the different cases for `fixInsert` are covered.
 Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https://www.geeksforgeeks.org/red-black-tree-set-2-insert/).
 
 ### 1.1 Red uncle cases
