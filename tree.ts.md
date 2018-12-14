@@ -1,5 +1,15 @@
 This module contains functions and objects which are not specific to either deletion or insertion of nodes/content.
 
+- [Tests](#tests)
+  - [1. `findNodeAtOffset`](#1-findnodeatoffset)
+  - [2. `calculateLineFeedCount`](#2-calculatelinefeedcount)
+  - [3. `calculateCharCount`](#3-calculatecharcount)
+  - [4. `recomputeTreeMetadata`](#4-recomputetreemetadata)
+    - [4.1 Add a node to the end](#41-add-a-node-to-the-end)
+    - [4.2 Add a node in the middle](#42-add-a-node-in-the-middle)
+  - [5. `nextNode`](#5-nextnode)
+  - [6. `prevNode`](#6-prevnode)
+
 # Tests
 
 The tree on which the tests runs on is:
