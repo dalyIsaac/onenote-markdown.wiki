@@ -260,7 +260,8 @@ Operations performed:
 
 **Buffers**:
 
-0. `"a b c \n d e f _"`
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f _ _ _ _ _ _"`
 
 **Max buffer length**: 8
 
