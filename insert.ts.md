@@ -213,7 +213,33 @@ Operations performed:
 
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"e f g h _ _ _ _"`
-1. `"i j \n k l _ _ _"`
+2. `"i j \n k l _ _ _"`
+
+#### 2.4.2 Test 2
+
+**Tree**:
+
+![2.4.2 test initial tree](insert.ts-images/2.4.2-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"ef"` at offset 5.**
+
+**Resulting tree**:
+
+![2.4.2 test resulting final tree](insert.ts-images/2.4.2-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"e f g h i j \n k"`
 
 ### 2.5 Scenario 5 - insertion at the start of the content
 
