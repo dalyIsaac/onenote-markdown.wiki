@@ -298,6 +298,32 @@ Operations performed:
 - **Create** a new node
 - **Create** a new buffer
 
+#### 2.6.1 Test 1
+
+**Tree**:
+
+![2.6.1 test initial tree](insert.ts-images/2.6.1-tree.svg)
+
+**Buffers**:
+
+0.`"a b c \n d e f _"`
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"gh\nij"` at offset 0.**
+
+**Resulting tree**:
+
+![2.6.1 test resulting final tree](insert.ts-images/2.6.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d e f _"`
+1. `"g h \n i j _ _ _"`
+
 ### 2.7 Scenario 7 - insertion inside a node
 
 **Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
