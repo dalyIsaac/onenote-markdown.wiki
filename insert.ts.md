@@ -4,9 +4,22 @@ Inserting content into a page entails creating and modifying a page's piece tabl
 
 # Insertion model
 
+_Note: The trees shown below include the full set of metadata in the tests themselves, but are left out of the diagrams._
+
 ## 1 Inserting nodes
 
-Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions.
+Inserting nodes is straightforward, and is an implementation of the red-black `insert` and `insert-fix` functions. The tests ensure that all of the different cases for `fixInsert` are covered.
+Test cases are based on [Red-Black Tree | Set 2 (Insert) by GeeksforGeeks](https://www.geeksforgeeks.org/red-black-tree-set-2-insert/).
+
+### 1.1 Red uncle cases
+
+#### 1.1.1 Right red uncle case
+
+![Right red uncle case](insert.ts-images/1.1.1-right-red-uncle.svg)
+
+#### 1.1.2 Left red uncle case
+
+![Left red uncle case](insert.ts-images/1.1.2-left-red-uncle.svg)
 
 ## 2 Inserting content
 
