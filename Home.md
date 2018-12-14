@@ -1,5 +1,5 @@
 Welcome to the onenote-markdown-prototype wiki!
 
-## Documentation nonetheless
+# Documentation notes
 
 - Diagrams are made using [draw.io](draw.io).
