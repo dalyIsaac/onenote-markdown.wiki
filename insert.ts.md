@@ -370,6 +370,29 @@ Get the second section of the original node.
 2. Insert the second half of the original node into the tree/piece table.
 3. Insert the new content into the tree/piece table.
 
+#### 2.7.1 Test 1
+
+**Tree**:
+
+![2.7.1 test initial tree](insert.ts-images/2.7.1-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d e f g h _ _ _ _ _ _ _"`
+
+`previouslyInsertedNodeIndex: 0`  
+`previouslyInsertedNodeOffset: 0`
+
+**Insert `"ij\nkl"` at offset 5.**
+
+**Resulting tree**:
+
+![2.7.1 test resulting final tree](insert.ts-images/2.7.1-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d e f g h i j \n k l _ _"`
+
 ### 2.8 Scenario 8 - insertion inside a node
 
 Option 1:
@@ -392,6 +415,6 @@ Steps:
 
 Get the second section of the original node.
 
-2. Remove the second section of the original node.
-3. Insert the second half of the original node into the tree/piece table.
-4. Insert the new content into the tree/piece table.
+1. Remove the second section of the original node.
+2. Insert the second half of the original node into the tree/piece table.
+3. Insert the new content into the tree/piece table.
