@@ -427,7 +427,7 @@ Get the second section of the original node.
 
 **Buffers**:
 
-1. `"a b c \n d e f g h _ _ _ _ _ _ _"`
+0. `"a b c \n d e f g h _ _ _ _ _ _ _"`
 
 **Max buffer length**: 16
 
@@ -444,3 +444,29 @@ Get the second section of the original node.
 
 0. `"a b c \n d e f g h _ _ _ _ _ _ _"`
 1. `"i j \n k l \n m n _ _ _ _ _ _ _ _"`
+
+#### 2.8.2 Test 2
+
+**Tree**:
+
+![2.8.2 test initial tree](insert.ts-images/2.8.2-tree.svg)
+
+**Buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+
+**Max buffer length**: 8
+
+`previouslyInsertedNodeIndex: null`  
+`previouslyInsertedNodeOffset: null`
+
+**Insert `"ef"` att offset 1.**
+
+**Resulting tree**:
+
+![2.8.2 test resulting final tree](insert.ts-images/2.8.2-final-tree.svg)
+
+**Resulting buffers**:
+
+0. `"a b c \n d _ _ _"` _readonly_
+1. `"b c \n d _ _ _ _"`
