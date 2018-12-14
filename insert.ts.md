@@ -14,24 +14,24 @@ Inserting content into a page entails creating and modifying nodes inside a page
       - [1.2.4 Right left case](#124-right-left-case)
   - [1.3 The inserted node is the root](#13-the-inserted-node-is-the-root)
   - [2 Inserting content](#2-inserting-content)
-    - [2.1 Scenario 1 - insertion at the end of the previously inserted into node](#21-scenario-1---insertion-at-the-end-of-the-previously-inserted-into-node)
+    - [2.1 Scenario 1: insertion at the end of the previously inserted into node](#21-scenario-1-insertion-at-the-end-of-the-previously-inserted-into-node)
       - [2.1.1 Test](#211-test)
-    - [2.2 Scenario 2 - insertion at the end of the previous inserted into node](#22-scenario-2---insertion-at-the-end-of-the-previous-inserted-into-node)
+    - [2.2 Scenario 2: insertion at the end of the previous inserted into node](#22-scenario-2-insertion-at-the-end-of-the-previous-inserted-into-node)
       - [2.2.1 Test](#221-test)
-    - [2.3 Scenario 3 - insertion at the end of a node](#23-scenario-3---insertion-at-the-end-of-a-node)
+    - [2.3 Scenario 3: insertion at the end of a node](#23-scenario-3-insertion-at-the-end-of-a-node)
       - [2.3.1 Test 1](#231-test-1)
       - [2.3.2 Test 2](#232-test-2)
-    - [2.4 Scenario 4 - insertion at the end of the previous inserted into node](#24-scenario-4---insertion-at-the-end-of-the-previous-inserted-into-node)
+    - [2.4 Scenario 4: insertion at the end of the previous inserted into node](#24-scenario-4-insertion-at-the-end-of-the-previous-inserted-into-node)
       - [2.4.1 Test 1](#241-test-1)
       - [2.4.2 Test 2](#242-test-2)
-    - [2.5 Scenario 5 - insertion at the start of the content](#25-scenario-5---insertion-at-the-start-of-the-content)
+    - [2.5 Scenario 5: insertion at the start of the content](#25-scenario-5-insertion-at-the-start-of-the-content)
       - [2.5.1 Test](#251-test)
-    - [2.6 Scenario 6 - insertion at the start of the content](#26-scenario-6---insertion-at-the-start-of-the-content)
+    - [2.6 Scenario 6: insertion at the start of the content](#26-scenario-6-insertion-at-the-start-of-the-content)
       - [2.6.1 Test 1](#261-test-1)
       - [2.6.2 Test 2](#262-test-2)
-    - [2.7 Scenario 7 - insertion inside a node](#27-scenario-7---insertion-inside-a-node)
+    - [2.7 Scenario 7: insertion inside a node](#27-scenario-7-insertion-inside-a-node)
       - [2.7.1 Test](#271-test)
-    - [2.8 Scenario 8 - insertion inside a node](#28-scenario-8---insertion-inside-a-node)
+    - [2.8 Scenario 8: insertion inside a node](#28-scenario-8-insertion-inside-a-node)
       - [2.8.1 Test 1](#281-test-1)
       - [2.8.2 Test 2](#282-test-2)
 
@@ -100,7 +100,7 @@ The node `x` is the newly inserted node.
 
 The implementation for inserting content relies on a custom model. There are eight scenarios for insertion.
 
-### 2.1 Scenario 1 - insertion at the end of the previously inserted into node
+### 2.1 Scenario 1: insertion at the end of the previously inserted into node
 
 ```TypeScript
 export interface PageContent {
@@ -154,7 +154,7 @@ Operations performed:
 
 0. `"a b _ _ _ _ _ _"`
 
-### 2.2 Scenario 2 - insertion at the end of the previous inserted into node
+### 2.2 Scenario 2: insertion at the end of the previous inserted into node
 
 **Offset**: the desired offset is the `previous node's offset + length + 1`.  
 **Buffer size**: the new content _**cannot**_ fit inside the last buffer.  
@@ -191,7 +191,7 @@ Operations performed:
 0. `"a b c \n d`
 1. `"e f _ _ _"`
 
-### 2.3 Scenario 3 - insertion at the end of a node
+### 2.3 Scenario 3: insertion at the end of a node
 
 **Offset**: the desired offset is `node's offset + length + 1`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -256,7 +256,7 @@ Operations performed:
 0. `"a b c \n d \_ \_ \_"` _readonly_
 1. `"e f g h i j \n k"`
 
-### 2.4 Scenario 4 - insertion at the end of the previous inserted into node
+### 2.4 Scenario 4: insertion at the end of the previous inserted into node
 
 Option 1:
 
@@ -329,7 +329,7 @@ Operations performed:
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"e f g h i j \n k"`
 
-### 2.5 Scenario 5 - insertion at the start of the content
+### 2.5 Scenario 5: insertion at the start of the content
 
 **Offset**: there does not exist a node such that the desired offset is `node's offset + length + 1`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -367,7 +367,7 @@ Operations performed:
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"e f g h \n i j _"`
 
-### 2.6 Scenario 6 - insertion at the start of the content
+### 2.6 Scenario 6: insertion at the start of the content
 
 Option 1:
 
@@ -438,7 +438,7 @@ Operations performed:
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"e f _ _ _ _ _ _"`
 
-### 2.7 Scenario 7 - insertion inside a node
+### 2.7 Scenario 7: insertion inside a node
 
 **Offset**: `node's offset ≤ offset ≤ node's offset + length`.  
 **Buffer size**: the new content can fit inside the last buffer.  
@@ -481,7 +481,7 @@ Get the second section of the original node.
 
 0. `"a b c \n d e f g h i j \n k l _ _"`
 
-### 2.8 Scenario 8 - insertion inside a node
+### 2.8 Scenario 8: insertion inside a node
 
 Option 1:
 
