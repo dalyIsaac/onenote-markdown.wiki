@@ -15,6 +15,13 @@ Deleting content from a page entails creating and modifying nodes inside a page'
       - [1.4.1 Scenario 7: sibling `s` is the right child of its parent](#141-scenario-7-sibling-s-is-the-right-child-of-its-parent)
       - [1.4.2 Scenario 8: sibling `s` is the left child of its parent](#142-scenario-8-sibling-s-is-the-left-child-of-its-parent)
     - [1.5 Scenario 9: delete the root](#15-scenario-9-delete-the-root)
+  - [2 Deleting content](#2-deleting-content)
+    - [2.1 Scenario 1: delete inside a single node](#21-scenario-1-delete-inside-a-single-node)
+      - [2.1.1 Scenario 1a: delete from the start to the end of a node](#211-scenario-1a-delete-from-the-start-to-the-end-of-a-node)
+        - [2.1.1.1 Test 1](#2111-test-1)
+        - [2.1.1.2 Test 2](#2112-test-2)
+        - [2.1.1.3 Test 3](#2113-test-3)
+        - [2.1.1.3 Test 4](#2113-test-4)
 
 # Deletion model
 
@@ -80,3 +87,27 @@ Deleting nodes is straightforward, and is an implementation of the red-black `de
 ### 1.5 Scenario 9: delete the root
 
 ![Deleting the root](delete.ts-images/1.5-root.svg)
+
+## 2 Deleting content
+
+The implementation for inserting content relies on a custom model. There are eight scenarios for deletion.
+
+### 2.1 Scenario 1: delete inside a single node
+
+#### 2.1.1 Scenario 1a: delete from the start to the end of a node
+
+##### 2.1.1.1 Test 1
+
+![Scenario 1a tree test 1](delete.ts-images/2-1-1-1.svg)
+
+##### 2.1.1.2 Test 2
+
+![Scenario 1a tree test 2](delete.ts-images/2-1-1-2.svg)
+
+##### 2.1.1.3 Test 3
+
+![Scenario 1a tree test 3](delete.ts-images/2-1-1-3.svg)
+
+##### 2.1.1.3 Test 4
+
+![Scenario 1a tree test 4](delete.ts-images/2-1-1-4.svg)
