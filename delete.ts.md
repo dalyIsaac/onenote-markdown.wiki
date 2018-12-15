@@ -22,29 +22,29 @@ Deleting content from a page entails creating and modifying nodes inside a page'
         - [2.1.1.2 Test 2](#2112-test-2)
         - [2.1.1.3 Test 3](#2113-test-3)
         - [2.1.1.3 Test 4](#2113-test-4)
-    - [2.1.2 Scenario 1b: delete from the start of a node to a point in the node](#212-scenario-1b-delete-from-the-start-of-a-node-to-a-point-in-the-node)
-      - [2.1.2.1 Test 1](#2121-test-1)
-      - [2.1.2.2 Test 2](#2122-test-2)
-      - [2.1.2.2 Test 3](#2122-test-3)
-      - [2.1.2.2 Test 4](#2122-test-4)
-      - [2.1.2.2 Test 5](#2122-test-5)
-      - [2.1.2.2 Test 6](#2122-test-6)
-    - [2.1.3 Scenario 1c: delete from a point in a node to the end of the node](#213-scenario-1c-delete-from-a-point-in-a-node-to-the-end-of-the-node)
-      - [2.1.3.1 Test 1](#2131-test-1)
-      - [2.1.3.2 Test 2](#2132-test-2)
-      - [2.1.3.3 Test 3](#2133-test-3)
-      - [2.1.3.4 Test 4](#2134-test-4)
-      - [2.1.3.5 Test 5](#2135-test-5)
-      - [2.1.3.6 Test 6](#2136-test-6)
-      - [2.1.3.7 Test 7](#2137-test-7)
-    - [2.1.4 Scenario 1d: delete from a point in a node to another point in the node](#214-scenario-1d-delete-from-a-point-in-a-node-to-another-point-in-the-node)
-      - [2.1.4.1 Test 1](#2141-test-1)
-      - [2.1.4.2 Test 2](#2142-test-2)
-      - [2.1.4.3 Test 3](#2143-test-3)
-      - [2.1.4.4 Test 4](#2144-test-4)
-      - [2.1.4.5 Test 5](#2145-test-5)
-      - [2.1.4.6 Test 6](#2146-test-6)
-      - [2.1.4.7 Test 7](#2147-test-7)
+      - [2.1.2 Scenario 1b: delete from the start of a node to a point in the node](#212-scenario-1b-delete-from-the-start-of-a-node-to-a-point-in-the-node)
+        - [2.1.2.1 Test 1](#2121-test-1)
+        - [2.1.2.2 Test 2](#2122-test-2)
+        - [2.1.2.2 Test 3](#2122-test-3)
+        - [2.1.2.2 Test 4](#2122-test-4)
+        - [2.1.2.2 Test 5](#2122-test-5)
+        - [2.1.2.2 Test 6](#2122-test-6)
+      - [2.1.3 Scenario 1c: delete from a point in a node to the end of the node](#213-scenario-1c-delete-from-a-point-in-a-node-to-the-end-of-the-node)
+        - [2.1.3.1 Test 1](#2131-test-1)
+        - [2.1.3.2 Test 2](#2132-test-2)
+        - [2.1.3.3 Test 3](#2133-test-3)
+        - [2.1.3.4 Test 4](#2134-test-4)
+        - [2.1.3.5 Test 5](#2135-test-5)
+        - [2.1.3.6 Test 6](#2136-test-6)
+        - [2.1.3.7 Test 7](#2137-test-7)
+      - [2.1.4 Scenario 1d: delete from a point in a node to another point in the node](#214-scenario-1d-delete-from-a-point-in-a-node-to-another-point-in-the-node)
+        - [2.1.4.1 Test 1](#2141-test-1)
+        - [2.1.4.2 Test 2](#2142-test-2)
+        - [2.1.4.3 Test 3](#2143-test-3)
+        - [2.1.4.4 Test 4](#2144-test-4)
+        - [2.1.4.5 Test 5](#2145-test-5)
+        - [2.1.4.6 Test 6](#2146-test-6)
+        - [2.1.4.7 Test 7](#2147-test-7)
 
 # Deletion model
 
@@ -135,88 +135,88 @@ The implementation for inserting content relies on a custom model. There are eig
 
 ![Scenario 1a tree test 4](delete.ts-images/2-1-1-4.svg)
 
-### 2.1.2 Scenario 1b: delete from the start of a node to a point in the node
+#### 2.1.2 Scenario 1b: delete from the start of a node to a point in the node
 
-#### 2.1.2.1 Test 1
+##### 2.1.2.1 Test 1
 
 ![Scenario 1b tree test 1](delete.ts-images/2-1-2-1.svg)
 
-#### 2.1.2.2 Test 2
+##### 2.1.2.2 Test 2
 
 ![Scenario 1b tree test 2](delete.ts-images/2-1-2-2.svg)
 
-#### 2.1.2.2 Test 3
+##### 2.1.2.2 Test 3
 
 ![Scenario 1b tree test 3](delete.ts-images/2-1-2-3.svg)
 
-#### 2.1.2.2 Test 4
+##### 2.1.2.2 Test 4
 
 ![Scenario 1b tree test 4](delete.ts-images/2-1-2-4.svg)
 
-#### 2.1.2.2 Test 5
+##### 2.1.2.2 Test 5
 
 ![Scenario 1b tree test 5](delete.ts-images/2-1-2-5.svg)
 
-#### 2.1.2.2 Test 6
+##### 2.1.2.2 Test 6
 
 ![Scenario 1b tree test 6](delete.ts-images/2-1-2-6.svg)
 
-### 2.1.3 Scenario 1c: delete from a point in a node to the end of the node
+#### 2.1.3 Scenario 1c: delete from a point in a node to the end of the node
 
-#### 2.1.3.1 Test 1
+##### 2.1.3.1 Test 1
 
 ![Scenario 1c tree test 1](delete.ts-images/2-1-3-1.svg)
 
-#### 2.1.3.2 Test 2
+##### 2.1.3.2 Test 2
 
 ![Scenario 1c tree test 2](delete.ts-images/2-1-3-2.svg)
 
-#### 2.1.3.3 Test 3
+##### 2.1.3.3 Test 3
 
 ![Scenario 1c tree test 3](delete.ts-images/2-1-3-3.svg)
 
-#### 2.1.3.4 Test 4
+##### 2.1.3.4 Test 4
 
 ![Scenario 1c tree test 4](delete.ts-images/2-1-3-4.svg)
 
-#### 2.1.3.5 Test 5
+##### 2.1.3.5 Test 5
 
 ![Scenario 1c tree test 5](delete.ts-images/2-1-3-5.svg)
 
-#### 2.1.3.6 Test 6
+##### 2.1.3.6 Test 6
 
 ![Scenario 1c tree test 6](delete.ts-images/2-1-3-6.svg)
 
-#### 2.1.3.7 Test 7
+##### 2.1.3.7 Test 7
 
 ![Scenario 1c tree test 7](delete.ts-images/2-1-3-7.svg)
 
-### 2.1.4 Scenario 1d: delete from a point in a node to another point in the node
+#### 2.1.4 Scenario 1d: delete from a point in a node to another point in the node
 
-#### 2.1.4.1 Test 1
+##### 2.1.4.1 Test 1
 
 ![Scenario 1d tree test 1](delete.ts-images/2-1-4-1.svg)
 
-#### 2.1.4.2 Test 2
+##### 2.1.4.2 Test 2
 
 ![Scenario 1d tree test 2](delete.ts-images/2-1-4-2.svg)
 
-#### 2.1.4.3 Test 3
+##### 2.1.4.3 Test 3
 
 ![Scenario 1d tree test 3](delete.ts-images/2-1-4-3.svg)
 
-#### 2.1.4.4 Test 4
+##### 2.1.4.4 Test 4
 
 ![Scenario 1d tree test 4](delete.ts-images/2-1-4-4.svg)
 
-#### 2.1.4.5 Test 5
+##### 2.1.4.5 Test 5
 
 ![Scenario 1d tree test 5](delete.ts-images/2-1-4-5.svg)
 
-#### 2.1.4.6 Test 6
+##### 2.1.4.6 Test 6
 
 ![Scenario 1d tree test 6](delete.ts-images/2-1-4-6.svg)
 
-#### 2.1.4.7 Test 7
+##### 2.1.4.7 Test 7
 
 ![Scenario 1d tree test 7](delete.ts-images/2-1-4-7.svg)
