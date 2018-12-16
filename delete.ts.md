@@ -45,28 +45,28 @@ Deleting content from a page entails creating and modifying nodes inside a page'
         - [2.1.4.5 Test 5](#2145-test-5)
         - [2.1.4.6 Test 6](#2146-test-6)
         - [2.1.4.7 Test 7](#2147-test-7)
-  - [2.2 Scenario 2: delete across multiple nodes](#22-scenario-2-delete-across-multiple-nodes)
-    - [2.2.1 Scenario 2a: delete from the start of a node to the end of another node](#221-scenario-2a-delete-from-the-start-of-a-node-to-the-end-of-another-node)
-      - [2.2.1.1 Test 1](#2211-test-1)
-      - [2.2.1.2 Test 2](#2212-test-2)
-      - [2.2.1.3 Test 3](#2213-test-3)
-      - [2.2.1.4 Test 4](#2214-test-4)
-      - [2.2.1.5 Test 5](#2215-test-5)
-      - [2.2.1.6 Test 6](#2216-test-6)
-      - [2.2.1.7 Test 7](#2217-test-7)
-      - [2.2.1.8 Test 8](#2218-test-8)
-    - [2.2.2 Scenario 2b: delete from the start of a node to a point in a node](#222-scenario-2b-delete-from-the-start-of-a-node-to-a-point-in-a-node)
-      - [2.2.2.1 Test 1](#2221-test-1)
-      - [2.2.2.2 Test 2](#2222-test-2)
-      - [2.2.2.3 Test 3](#2223-test-3)
-      - [2.2.2.4 Test 4](#2224-test-4)
-    - [2.2.3 Scenario 2c: delete from a point in a node to the end of another node](#223-scenario-2c-delete-from-a-point-in-a-node-to-the-end-of-another-node)
-      - [2.2.3.1 Test 1](#2231-test-1)
-      - [2.2.3.2 Test 2](#2232-test-2)
-      - [2.2.3.3 Test 3](#2233-test-3)
-      - [2.2.3.4 Test 4](#2234-test-4)
-      - [2.2.3.5 Test 5](#2235-test-5)
-      - [2.2.3.6 Test 6](#2236-test-6)
+    - [2.2 Scenario 2: delete across multiple nodes](#22-scenario-2-delete-across-multiple-nodes)
+      - [2.2.1 Scenario 2a: delete from the start of a node to the end of another node](#221-scenario-2a-delete-from-the-start-of-a-node-to-the-end-of-another-node)
+        - [2.2.1.1 Test 1](#2211-test-1)
+        - [2.2.1.2 Test 2](#2212-test-2)
+        - [2.2.1.3 Test 3](#2213-test-3)
+        - [2.2.1.4 Test 4](#2214-test-4)
+        - [2.2.1.5 Test 5](#2215-test-5)
+        - [2.2.1.6 Test 6](#2216-test-6)
+        - [2.2.1.7 Test 7](#2217-test-7)
+        - [2.2.1.8 Test 8](#2218-test-8)
+      - [2.2.2 Scenario 2b: delete from the start of a node to a point in a node](#222-scenario-2b-delete-from-the-start-of-a-node-to-a-point-in-a-node)
+        - [2.2.2.1 Test 1](#2221-test-1)
+        - [2.2.2.2 Test 2](#2222-test-2)
+        - [2.2.2.3 Test 3](#2223-test-3)
+        - [2.2.2.4 Test 4](#2224-test-4)
+      - [2.2.3 Scenario 2c: delete from a point in a node to the end of another node](#223-scenario-2c-delete-from-a-point-in-a-node-to-the-end-of-another-node)
+        - [2.2.3.1 Test 1](#2231-test-1)
+        - [2.2.3.2 Test 2](#2232-test-2)
+        - [2.2.3.3 Test 3](#2233-test-3)
+        - [2.2.3.4 Test 4](#2234-test-4)
+        - [2.2.3.5 Test 5](#2235-test-5)
+        - [2.2.3.6 Test 6](#2236-test-6)
 
 # Deletion model
 
@@ -243,7 +243,7 @@ The implementation for inserting content relies on a custom model. There are eig
 
 ![Scenario 1d tree test 7](delete.ts-images/2-1-4-7.svg)
 
-## 2.2 Scenario 2: delete across multiple nodes
+### 2.2 Scenario 2: delete across multiple nodes
 
 All of the tests for scenario 2 have the initial tree as specified below:
 
@@ -272,80 +272,80 @@ Notes for the tests below:
 - The offsets are the offsets of the node within the content at that time. Offsets are not actually stored inside the piece table - they are calculated using `leftCharCount`, `leftLineFeedCount`, `length`, and `lineFeedCount`.
 - The offsets shown in the second diagram after a deletion are the offsets of the retained characters inside the text content/page _before_ the deletion occurred.
 
-### 2.2.1 Scenario 2a: delete from the start of a node to the end of another node
+#### 2.2.1 Scenario 2a: delete from the start of a node to the end of another node
 
-#### 2.2.1.1 Test 1
+##### 2.2.1.1 Test 1
 
 ![Scenario 2a test 1](delete.ts-images/2-2-1-1.svg)
 
-#### 2.2.1.2 Test 2
+##### 2.2.1.2 Test 2
 
 ![Scenario 2a test 2](delete.ts-images/2-2-1-2.svg)
 
-#### 2.2.1.3 Test 3
+##### 2.2.1.3 Test 3
 
 ![Scenario 2a test 3](delete.ts-images/2-2-1-3.svg)
 
-#### 2.2.1.4 Test 4
+##### 2.2.1.4 Test 4
 
 ![Scenario 2a test 4](delete.ts-images/2-2-1-4.svg)
 
-#### 2.2.1.5 Test 5
+##### 2.2.1.5 Test 5
 
 ![Scenario 2a test 5](delete.ts-images/2-2-1-5.svg)
 
-#### 2.2.1.6 Test 6
+##### 2.2.1.6 Test 6
 
 ![Scenario 2a test 6](delete.ts-images/2-2-1-6.svg)
 
-#### 2.2.1.7 Test 7
+##### 2.2.1.7 Test 7
 
 ![Scenario 2a test 7](delete.ts-images/2-2-1-7.svg)
 
-#### 2.2.1.8 Test 8
+##### 2.2.1.8 Test 8
 
 ![Scenario 2a test 8](delete.ts-images/2-2-1-8.svg)
 
-### 2.2.2 Scenario 2b: delete from the start of a node to a point in a node
+#### 2.2.2 Scenario 2b: delete from the start of a node to a point in a node
 
-#### 2.2.2.1 Test 1
+##### 2.2.2.1 Test 1
 
 ![Scenario 2b test 1](delete.ts-images/2-2-2-1.svg)
 
-#### 2.2.2.2 Test 2
+##### 2.2.2.2 Test 2
 
 ![Scenario 2b test 2](delete.ts-images/2-2-2-2.svg)
 
-#### 2.2.2.3 Test 3
+##### 2.2.2.3 Test 3
 
 ![Scenario 2b test 3](delete.ts-images/2-2-2-3.svg)
 
-#### 2.2.2.4 Test 4
+##### 2.2.2.4 Test 4
 
 ![Scenario 2b test 4](delete.ts-images/2-2-2-4.svg)
 
-### 2.2.3 Scenario 2c: delete from a point in a node to the end of another node
+#### 2.2.3 Scenario 2c: delete from a point in a node to the end of another node
 
-#### 2.2.3.1 Test 1
+##### 2.2.3.1 Test 1
 
 ![Scenario 2c test 1](delete.ts-images/2-2-3-1.svg)
 
-#### 2.2.3.2 Test 2
+##### 2.2.3.2 Test 2
 
 ![Scenario 2c test 2](delete.ts-images/2-2-3-2.svg)
 
-#### 2.2.3.3 Test 3
+##### 2.2.3.3 Test 3
 
 ![Scenario 2c test 3](delete.ts-images/2-2-3-3.svg)
 
-#### 2.2.3.4 Test 4
+##### 2.2.3.4 Test 4
 
 ![Scenario 2c test 4](delete.ts-images/2-2-3-4.svg)
 
-#### 2.2.3.5 Test 5
+##### 2.2.3.5 Test 5
 
 ![Scenario 2c test 5](delete.ts-images/2-2-3-5.svg)
 
-#### 2.2.3.6 Test 6
+##### 2.2.3.6 Test 6
 
 ![Scenario 2c test 6](delete.ts-images/2-2-3-6.svg)
