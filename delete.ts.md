@@ -53,8 +53,8 @@ Deleting content from a page entails creating and modifying nodes inside a page'
       - [2.2.1.4 Test 4](#2214-test-4)
       - [2.2.1.5 Test 5](#2215-test-5)
       - [2.2.1.6 Test 6](#2216-test-6)
-      - [2.2.1.5 Test 7](#2215-test-7)
-      - [2.2.1.5 Test 8](#2215-test-8)
+      - [2.2.1.7 Test 7](#2217-test-7)
+      - [2.2.1.8 Test 8](#2218-test-8)
 
 # Deletion model
 
@@ -282,10 +282,10 @@ Nodes which are colored in have content deleted from them.
 
 ![Scenario 2a test 6](delete.ts-images/2-2-1-6.svg)
 
-#### 2.2.1.5 Test 7
+#### 2.2.1.7 Test 7
 
 ![Scenario 2a test 7](delete.ts-images/2-2-1-7.svg)
 
-#### 2.2.1.5 Test 8
+#### 2.2.1.8 Test 8
 
 ![Scenario 2a test 8](delete.ts-images/2-2-1-8.svg)
