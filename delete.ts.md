@@ -277,6 +277,7 @@ Notes for the tests below:
 - Nodes which are colored in have content deleted from them.
 - The offsets are the offsets of the node within the content at that time. Offsets are not actually stored inside the piece table - they are calculated using `leftCharCount`, `leftLineFeedCount`, `length`, and `lineFeedCount`.
 - The offsets shown in the second diagram after a deletion are the offsets of the retained characters inside the text content/page _before_ the deletion occurred.
+- Deleted nodes have the color black - this was done to make it easier for testing.
 - Sorry for mangling the poem.
 
 #### 2.2.1 Scenario 2a: delete from the start of a node to the end of another node
