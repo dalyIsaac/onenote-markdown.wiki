@@ -67,6 +67,12 @@ Deleting content from a page entails creating and modifying nodes inside a page'
         - [2.2.3.4 Test 4](#2234-test-4)
         - [2.2.3.5 Test 5](#2235-test-5)
         - [2.2.3.6 Test 6](#2236-test-6)
+      - [2.2.4 Scenario 2d: delete from a point in a node to a point in another node](#224-scenario-2d-delete-from-a-point-in-a-node-to-a-point-in-another-node)
+        - [2.2.4.1 Test 1](#2241-test-1)
+        - [2.2.4.2 Test 2](#2242-test-2)
+        - [2.2.4.3 Test 3](#2243-test-3)
+        - [2.2.4.4 Test 4](#2244-test-4)
+        - [2.2.4.5 Test 5](#2245-test-5)
 
 # Deletion model
 
@@ -271,6 +277,7 @@ Notes for the tests below:
 - Nodes which are colored in have content deleted from them.
 - The offsets are the offsets of the node within the content at that time. Offsets are not actually stored inside the piece table - they are calculated using `leftCharCount`, `leftLineFeedCount`, `length`, and `lineFeedCount`.
 - The offsets shown in the second diagram after a deletion are the offsets of the retained characters inside the text content/page _before_ the deletion occurred.
+- Sorry for mangling the poem.
 
 #### 2.2.1 Scenario 2a: delete from the start of a node to the end of another node
 
@@ -349,3 +356,25 @@ Notes for the tests below:
 ##### 2.2.3.6 Test 6
 
 ![Scenario 2c test 6](delete.ts-images/2-2-3-6.svg)
+
+#### 2.2.4 Scenario 2d: delete from a point in a node to a point in another node
+
+##### 2.2.4.1 Test 1
+
+![Scenario 2d test 1](delete.ts-images/2-2-4-1.svg)
+
+##### 2.2.4.2 Test 2
+
+![Scenario 2d test ](delete.ts-images/2-2-4-2.svg)
+
+##### 2.2.4.3 Test 3
+
+![Scenario 2d test 3](delete.ts-images/2-2-4-3.svg)
+
+##### 2.2.4.4 Test 4
+
+![Scenario 2d test 4](delete.ts-images/2-2-4-4.svg)
+
+##### 2.2.4.5 Test 5
+
+![Scenario 2d test 5](delete.ts-images/2-2-4-5.svg)
