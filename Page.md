@@ -89,3 +89,7 @@ xGrandParent = {
 ```
 
 This can cause instances where object references aren't updated - for more see [issue #15](https://github.com/dalyIsaac/onenote-markdown/issues/15).
+
+# Offsets
+
+Like the Visual Studio Code implementation, the offset (number) range `{ start: x, end: y }` refers to the range of characters starting from the position `x` to the character before the position `y`.
