@@ -1,5 +1,8 @@
 This module contains functions and objects which are not specific to either deletion or insertion of nodes/content.
 
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
 - [Tests](#tests)
   - [1. `findNodeAtOffset`](#1-findnodeatoffset)
   - [2. `calculateLineFeedCount`](#2-calculatelinefeedcount)

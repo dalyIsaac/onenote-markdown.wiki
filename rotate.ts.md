@@ -1,5 +1,8 @@
 As stated in [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf), `leftRotate` and `rightRotate` are used to modify the tree to ensure that the properties of a red-black tree are adhered to.
 
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
 - [Tests](#tests)
   - [1 Left rotate](#1-left-rotate)
     - [1.1 One node case](#11-one-node-case)

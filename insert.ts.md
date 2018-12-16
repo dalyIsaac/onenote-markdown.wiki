@@ -2,6 +2,9 @@ This module provides functions and an interface definition for inserting string 
 
 Inserting content into a page entails creating and modifying nodes inside a page's piece table. The souce code for inserting nodes is based on both the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer) and [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
 
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
 - [Insertion model](#insertion-model)
   - [1 Inserting nodes](#1-inserting-nodes)
     - [1.1 Red uncle cases](#11-red-uncle-cases)

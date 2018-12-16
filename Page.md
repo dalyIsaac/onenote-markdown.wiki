@@ -14,6 +14,12 @@ Each `PageContent` object contains:
 
 Like the Visual Studio Code implementation, a red-black tree is used to store the nodes to improve inserting, deleting, and finding nodes - for the specifics read their [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation#_finding-a-new-text-buffer-implementation).
 
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [Differences from VSCode](#differences-from-vscode)
+- [Offsets](#offsets)
+
 # Differences from VSCode
 
 The [VSCode `TreeNode` class](https://github.com/Microsoft/vscode/blob/6dee339629574b60e9651f04e57374d9f564526d/src/vs/editor/common/model/pieceTreeTextBuffer/rbTreeBase.ts#L8) has a structure roughly like:
