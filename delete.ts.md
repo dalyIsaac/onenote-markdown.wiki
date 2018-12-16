@@ -45,6 +45,12 @@ Deleting content from a page entails creating and modifying nodes inside a page'
         - [2.1.4.5 Test 5](#2145-test-5)
         - [2.1.4.6 Test 6](#2146-test-6)
         - [2.1.4.7 Test 7](#2147-test-7)
+  - [2.2 Scenario 2: delete across multiple nodes](#22-scenario-2-delete-across-multiple-nodes)
+    - [2.2.1 Scenario 2a: delete from the start of a node to the end of another node](#221-scenario-2a-delete-from-the-start-of-a-node-to-the-end-of-another-node)
+      - [2.2.1.1 Test 1](#2211-test-1)
+      - [2.2.1.2 Test 2](#2212-test-2)
+      - [2.2.1.3 Test 3](#2213-test-3)
+      - [2.2.1.4 Test 4](#2214-test-4)
 
 # Deletion model
 
@@ -220,3 +226,46 @@ The implementation for inserting content relies on a custom model. There are eig
 ##### 2.1.4.7 Test 7
 
 ![Scenario 1d tree test 7](delete.ts-images/2-1-4-7.svg)
+
+## 2.2 Scenario 2: delete across multiple nodes
+
+All of the tests for scenario 2 have the initial tree as specified below:
+
+**Actual text**:
+
+``` text
+Do not go gentle into that good night,
+Old age should burn and rave at close of day;
+Rage, rage against the dying of the light.
+```
+
+**Buffers**:
+
+0. Do not go gentle into that good night,  
+   Old age should burn and rage at close of shop;  
+   Todo: Add the end of this stanza
+1. vdayRave, rave against the dying of the lightgg.
+
+**Tree**:
+
+![Scenario 2 base tree](delete.ts-images/2-2-tree.svg)
+
+Nodes which are colored in have content deleted from them.
+
+### 2.2.1 Scenario 2a: delete from the start of a node to the end of another node
+
+#### 2.2.1.1 Test 1
+
+![Scenario 2a test 1](delete.ts-images/2-2-1-1.svg)
+
+#### 2.2.1.2 Test 2
+
+![Scenario 2a test 2](delete.ts-images/2-2-1-2.svg)
+
+#### 2.2.1.3 Test 3
+
+![Scenario 2a test 3](delete.ts-images/2-2-1-3.svg)
+
+#### 2.2.1.4 Test 4
+
+![Scenario 2a test 4](delete.ts-images/2-2-1-4.svg)
