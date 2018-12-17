@@ -266,10 +266,10 @@ Rage, rage against the dying of the light.
 
 **Buffers**:
 
-0. Do not go gentle into that good night,  
+0. "Do not go gentle into that good night,  
    Old age should burn and rage at close of shop;  
-   Todo: Add the end of this stanza
-1. vdayRave, rave against the dying of the lightgg.
+   Todo: Add the end of this stanza" _readonly_
+1. "vdayRave, rave against the dying of the lightgg."
 
 **Tree**:
 
