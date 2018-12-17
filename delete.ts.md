@@ -273,7 +273,7 @@ Rage, rage against the dying of the light.
 
 **Tree**:
 
-![Scenario 2 base tree](delete.ts-images/2-2-tree.svg)
+![Scenario 2 base tree](reducer.ts-images/test-tree.svg)
 
 Notes for the tests below:
 
