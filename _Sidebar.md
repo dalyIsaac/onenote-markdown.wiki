@@ -10,6 +10,7 @@
 [State Overview](State)
 
 - [Page](page)
+  - [reducer](page/reducer.ts)
   - [tree/createNewPage.ts](createNewPage.ts)
   - [tree/rotate.ts](rotate.ts)
   - [tree/tree.ts](tree.ts)
