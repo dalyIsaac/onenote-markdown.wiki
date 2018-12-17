@@ -1,1 +1,81 @@
-# Hello world
+This module contains the reducer for the `StatePages` slice of the state.
+
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [1 Tests](#1-tests)
+  - [1.1 Action tests](#11-action-tests)
+  - [1.1.1 Invalid action type](#111-invalid-action-type)
+  - [1.1.2 Invalid page idea](#112-invalid-page-idea)
+  - [1.2 Common tree operations](#12-common-tree-operations)
+    - [1.2.1 Insertion](#121-insertion)
+    - [1.2.2 Deletion](#122-deletion)
+    - [1.2.3 Replacement](#123-replacement)
+    - [1.2.4 Create new page](#124-create-new-page)
+
+# 1 Tests
+
+## 1.1 Action tests
+
+## 1.1.1 Invalid action type
+
+This ensures that the returned state will be the same object (i.e. same values and references).
+
+## 1.1.2 Invalid page idea
+
+This ensures that the returned state will be the same object (i.e. same values and references).
+
+## 1.2 Common tree operations
+
+**Actual text**:
+
+``` text
+Do not go gentle into that good night,
+Old age should burn and rave at close of day;
+Rage, rage against the dying of the light.
+```
+
+**Buffers**:
+
+0. "Do not go gentle into that good night,  
+   Old age should burn and rage at close of shop;  
+   Todo: Add the end of this stanza" _readonly_
+1. "vdayRave, rave against the dying of the lightgg."
+
+**Tree**:
+
+![Initial tree](reducer.ts-images/test-tree.svg)
+
+Notes for the tests below:
+
+- Nodes which are colored in have content deleted from them.
+- The offsets are the offsets of the node within the content at that time. Offsets are not actually stored inside the piece table - they are calculated using `leftCharCount`, `leftLineFeedCount`, `length`, and `lineFeedCount`.
+- The offsets shown in the second diagram after a deletion are the offsets of the retained characters inside the text content/page _before_ the deletion occurred.
+- Deleted nodes have the color black - this was done to make it easier for testing.
+- Sorry for mangling the poem.
+
+### 1.2.1 Insertion
+
+This test ensures that an insertion takes place (and also checks that the insertion was correct, though this is tested more thoroughly in [tree/insert.ts](insert.ts)).
+
+It also checks that the object references for the state are different. Checks for object references inside the page take place inside [tree/insert.ts](insert.ts).
+
+![Insertion test trees](reducer.ts-images/1-2-1.svg)
+
+### 1.2.2 Deletion
+
+This test ensures that a deletion takes place (and also checks that the deletion was correct, though this is tested more thoroughly in [tree/delete.ts](delete.ts)).
+
+It also checks that the object references for the state are different. Checks for object references take place in [tree/delete.ts](delete.ts).
+
+![Deletion test trees](reducer.ts-images/1-2-2.svg)
+
+### 1.2.3 Replacement
+
+This test ensures that a replacement takes place (and also checks that the replacement was correct). A replacement consists of a deletion between two offsets, and an insertion at the start offset.
+
+![Replacement test trees](reducer.ts-images/1-2-3.svg)
+
+### 1.2.4 Create new page
+
+This test was stolen from `createNewPage.ts`, to ensure that the reducer works when storing a new page inside the content. Creating a new page is tested more throughly in [tree/createNewPage.ts](createNewPage.ts).
