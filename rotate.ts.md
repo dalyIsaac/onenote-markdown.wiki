@@ -19,7 +19,7 @@ This module provides the `leftRotate` and `rightRotate` functions.
 
 Note: The tests contain the full metadata for the nodes. Node numbers are also contained within the `buffer` property, as the `buffers` array is not being used in these tests.
 
-## 1 Left rotate
+## 1. Left rotate
 
 ### 1.1 One node case
 
@@ -33,7 +33,7 @@ Note: The tests contain the full metadata for the nodes. Node numbers are also c
 
 ![Left rotate - complex tree](rotate.ts-images/left-complex-tree.svg)
 
-## 2 Right rotate
+## 2. Right rotate
 
 ### 2.1 One node case
 

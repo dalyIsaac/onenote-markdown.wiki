@@ -13,7 +13,7 @@ This module contains the reducer for the `StatePages` slice of the state.
     - [1.2.3 Replacement](#123-replacement)
     - [1.2.4 Create new page](#124-create-new-page)
 
-# 1 Tests
+# 1. Tests
 
 ## 1.1 Action tests
 

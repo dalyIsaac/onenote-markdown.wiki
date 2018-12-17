@@ -17,10 +17,10 @@ Like the Visual Studio Code implementation, a red-black tree is used to store th
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Differences from VSCode](#differences-from-vscode)
-- [Offsets](#offsets)
+- [1. Differences from VSCode](#1-differences-from-vscode)
+- [2. Offsets](#2-offsets)
 
-# Differences from VSCode
+# 1. Differences from VSCode
 
 The [VSCode `TreeNode` class](https://github.com/Microsoft/vscode/blob/6dee339629574b60e9651f04e57374d9f564526d/src/vs/editor/common/model/pieceTreeTextBuffer/rbTreeBase.ts#L8) has a structure roughly like:
 
@@ -96,6 +96,6 @@ xGrandParent = {
 
 This can cause instances where object references aren't updated - for more see [issue #15](https://github.com/dalyIsaac/onenote-markdown/issues/15).
 
-# Offsets
+# 2. Offsets
 
 Like the Visual Studio Code implementation, the offset (number) range `{ start: x, end: y }` refers to the range of characters starting from the position `x` to the character before the position `y`.

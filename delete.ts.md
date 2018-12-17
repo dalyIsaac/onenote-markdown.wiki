@@ -81,7 +81,7 @@ Deleting content from a page entails creating and modifying nodes inside a page'
 
 _Note: The trees shown below include the full set of metadata in the tests themselves, but are left out of the diagrams._
 
-## 1 Deleting nodes
+## 1. Deleting nodes
 
 Deleting nodes is straightforward, and is an implementation of the red-black `delete` and `delete-fix` functions. These tests ensure that all of the different cases for `fixDelete` are covered. Test cases are based on [Red-Black Tree | Set 3 (Delete)](https://www.geeksforgeeks.org/red-black-tree-set-3-delete-2/).
 
@@ -142,7 +142,7 @@ Deleting nodes is straightforward, and is an implementation of the red-black `de
 
 ![Deleting the root](delete.ts-images/1.5-root.svg)
 
-## 2 Deleting content
+## 2. Deleting content
 
 The implementation for inserting content relies on a custom model. There are eight scenarios for deletion.
 
