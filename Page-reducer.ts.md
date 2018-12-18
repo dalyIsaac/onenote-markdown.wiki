@@ -7,7 +7,7 @@ This module contains the reducer for the `StatePages` slice of the state.
 - [2. Tests](#2-tests)
   - [2.1 Action tests](#21-action-tests)
   - [2.1.1 Invalid action type](#211-invalid-action-type)
-  - [2.1.2 Invalid page idea](#212-invalid-page-idea)
+  - [2.1.2 Invalid page id](#212-invalid-page-id)
   - [2.2 Common tree operations](#22-common-tree-operations)
     - [2.2.1 Insertion](#221-insertion)
     - [2.2.2 Deletion](#222-deletion)
@@ -67,9 +67,9 @@ export interface BufferCursor {
 
 This ensures that the returned state will be the same object (i.e. same values and references).
 
-## 2.1.2 Invalid page idea
+## 2.1.2 Invalid page id
 
-This ensures that the returned state will be the same object (i.e. same values and references).
+If the `pageId` of the page inside the action is **not inside the state** and the **action type is not `STORE_RECEIVED_PAGE`**, then the returned state will be the same page object as the page object passed in.
 
 ## 2.2 Common tree operations
 
