@@ -3,29 +3,75 @@ This module contains the reducer for the `StatePages` slice of the state.
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [1 Tests](#1-tests)
-  - [1.1 Action tests](#11-action-tests)
-  - [1.1.1 Invalid action type](#111-invalid-action-type)
-  - [1.1.2 Invalid page idea](#112-invalid-page-idea)
-  - [1.2 Common tree operations](#12-common-tree-operations)
-    - [1.2.1 Insertion](#121-insertion)
-    - [1.2.2 Deletion](#122-deletion)
-    - [1.2.3 Replacement](#123-replacement)
-    - [1.2.4 Create new page](#124-create-new-page)
+- [1. Immutability](#1-immutability)
+- [2. Tests](#2-tests)
+  - [2.1 Action tests](#21-action-tests)
+  - [2.1.1 Invalid action type](#211-invalid-action-type)
+  - [2.1.2 Invalid page idea](#212-invalid-page-idea)
+  - [2.2 Common tree operations](#22-common-tree-operations)
+    - [2.2.1 Insertion](#221-insertion)
+    - [2.2.2 Deletion](#222-deletion)
+    - [2.2.3 Replacement](#223-replacement)
+    - [2.2.4 Create new page](#224-create-new-page)
 
-# 1. Tests
+# 1. Immutability
 
-## 1.1 Action tests
+To ensure immutability, for each action type the page is extracted into a new object, with new `buffers` and `nodes` arrays. This means the child funtions only have to worry about not mutating the individual nodes and buffers.
 
-## 1.1.1 Invalid action type
+The extracted page is cast to `PageContentMutable`, which has the definition of:
+
+``` TypeScript
+export interface PageContentMutable {
+  buffers: Buffer[];
+  readonly newlineFormat: ReadonlyArray<CharValues>;
+  nodes: Node[];
+  root: number;
+  previouslyInsertedNodeIndex: number | null;
+  previouslyInsertedNodeOffset: number | null;
+}
+```
+
+Note the type of `buffers` and `nodes` - they're not `ReadonlyArray<type>`. However, both `Buffer` and `Node` are immutable:
+
+``` TypeScript
+export interface Buffer {
+  readonly isReadOnly: boolean;
+  readonly lineStarts: ReadonlyArray<number>;
+  readonly content: string;
+}
+
+export interface Node {
+  readonly bufferIndex: number;
+  readonly start: BufferCursor;
+  readonly end: BufferCursor;
+  readonly leftCharCount: number;
+  readonly leftLineFeedCount: number;
+  readonly length: number;
+  readonly lineFeedCount: number;
+  readonly color: Color;
+  readonly parent: number;
+  readonly left: number;
+  readonly right: number;
+}
+
+export interface BufferCursor {
+  readonly column: number;
+  readonly line: number;
+}
+```
+# 2. Tests
+
+## 2.1 Action tests
+
+## 2.1.1 Invalid action type
 
 This ensures that the returned state will be the same object (i.e. same values and references).
 
-## 1.1.2 Invalid page idea
+## 2.1.2 Invalid page idea
 
 This ensures that the returned state will be the same object (i.e. same values and references).
 
-## 1.2 Common tree operations
+## 2.2 Common tree operations
 
 **Actual text**:
 
@@ -37,10 +83,10 @@ Rage, rage against the dying of the light.
 
 **Buffers**:
 
-0. "Do not go gentle into that good night,  
+1. "Do not go gentle into that good night,  
    Old age should burn and rage at close of shop;  
    Todo: Add the end of this stanza" _readonly_
-1. "vdayRave, rave against the dying of the lightgg."
+2. "vdayRave, rave against the dying of the lightgg."
 
 **Tree**:
 
@@ -54,7 +100,7 @@ Notes for the tests below:
 - Deleted nodes have the color black - this was done to make it easier for testing.
 - Sorry for mangling the poem.
 
-### 1.2.1 Insertion
+### 2.2.1 Insertion
 
 This test ensures that an insertion takes place (and also checks that the insertion was correct, though this is tested more thoroughly in [tree/insert.ts](insert.ts)).
 
@@ -62,7 +108,7 @@ It also checks that the object references for the state are different. Checks fo
 
 ![Insertion test trees](reducer.ts-images/1-2-1.svg)
 
-### 1.2.2 Deletion
+### 2.2.2 Deletion
 
 This test ensures that a deletion takes place (and also checks that the deletion was correct, though this is tested more thoroughly in [tree/delete.ts](delete.ts)).
 
@@ -70,12 +116,12 @@ It also checks that the object references for the state are different. Checks fo
 
 ![Deletion test trees](reducer.ts-images/1-2-2.svg)
 
-### 1.2.3 Replacement
+### 2.2.3 Replacement
 
 This test ensures that a replacement takes place (and also checks that the replacement was correct). A replacement consists of a deletion between two offsets, and an insertion at the start offset.
 
 ![Replacement test trees](reducer.ts-images/1-2-3.svg)
 
-### 1.2.4 Create new page
+### 2.2.4 Create new page
 
 This test was stolen from `createNewPage.ts`, to ensure that the reducer works when storing a new page inside the content. Creating a new page is tested more throughly in [tree/createNewPage.ts](createNewPage.ts).

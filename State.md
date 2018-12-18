@@ -32,4 +32,4 @@ var q = { x: 1, y: 2 };
 newState = q;
 ```
 
-However, there is a disadvantage in that interface definitions have a large amount of duplication. 
+However, there is a disadvantage in that interface definitions have a large amount of duplication.
