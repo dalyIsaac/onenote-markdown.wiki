@@ -30,6 +30,7 @@ and their respective attributes.
   - [1.5 Highlighted text](#15-highlighted-text)
   - [1.6 Superscript](#16-superscript)
   - [1.7 Subscript](#17-subscript)
+  - [1.8 Quotes (charRef)](#18-quotes-charref)
 
 # 1. Tests
 
@@ -149,3 +150,22 @@ color:#595959;margin-top:0pt;margin-bottom:0pt">Citation</cite>
     </body>
 </html>
 ```
+
+## 1.8 Quotes (charRef)
+
+``` HTML
+<html lang="en-NZ">
+    <head>
+        <title>This is the title</title>
+            <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+            <meta name="created" content="2018-09-03T14:08:00.0000000" />
+    </head>
+    <body data-absolute-enabled="true" style="font-family:Calibri;font-size:11pt">
+        <p id="p:{6cb59116-8e61-03a9-39ef-edf64004790d}{130}" style="margin-top:0pt; margin-bottom:0pt">  
+            <span style="font-weight:bold">&quot;this is bold and in quotes&quot;</span>
+        </p>
+    </body>
+</html>
+```
+
+The charref `&quot;` will become the character `"`.
