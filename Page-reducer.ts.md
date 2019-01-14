@@ -13,6 +13,7 @@ This module contains the reducer for the `StatePages` slice of the state.
     - [2.2.2 Deletion](#222-deletion)
     - [2.2.3 Replacement](#223-replacement)
     - [2.2.4 Create new page](#224-create-new-page)
+    - [2.2.5 Parse an HTML page](#225-parse-an-html-page)
 
 # 1. Immutability
 
@@ -125,3 +126,22 @@ This test ensures that a replacement takes place (and also checks that the repla
 ### 2.2.4 Create new page
 
 This test was stolen from `createNewPage.ts`, to ensure that the reducer works when storing a new page inside the content. Creating a new page is tested more throughly in [tree/createNewPage.ts](createNewPage.ts).
+
+### 2.2.5 Parse an HTML page
+
+This test ensures that a OneNote page can be parsed into a `PageContent` object.
+
+``` HTML
+<html lang="en-NZ">
+  <head>
+    <title>This is the title</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="created" content="2018-09-03T14:08:00.0000000" />
+  </head>
+  <body data-absolute-enabled="true" style="font-family:Calibri;font-size:11pt">
+    <p id="p:{6cb59116-8e61-03a9-39ef-edf64004790d}{130}" style="margin-top:0pt; margin-bottom:0pt">
+      <span style="font-weight:bold">&quot;this is bold and in quotes&quot;</span>
+    </p> 
+  </body>
+</html>
+```
