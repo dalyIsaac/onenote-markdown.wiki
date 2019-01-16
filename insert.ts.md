@@ -6,7 +6,7 @@ Inserting content into a page entails creating and modifying nodes inside a page
 
 - [Table of Contents](#table-of-contents)
 - [Insertion model](#insertion-model)
-  - [1 Inserting nodes](#1-inserting-nodes)
+  - [1. Inserting nodes](#1-inserting-nodes)
     - [1.1 Red uncle cases](#11-red-uncle-cases)
       - [1.1.1 Right red uncle case](#111-right-red-uncle-case)
       - [1.1.2 Left red uncle case](#112-left-red-uncle-case)
@@ -16,7 +16,7 @@ Inserting content into a page entails creating and modifying nodes inside a page
       - [1.2.3 Right right case](#123-right-right-case)
       - [1.2.4 Right left case](#124-right-left-case)
   - [1.3 The inserted node is the root](#13-the-inserted-node-is-the-root)
-  - [2 Inserting content](#2-inserting-content)
+  - [2. Inserting content](#2-inserting-content)
     - [2.1 Scenario 1: insertion at the end of the previously inserted into node](#21-scenario-1-insertion-at-the-end-of-the-previously-inserted-into-node)
       - [2.1.1 Test](#211-test)
     - [2.2 Scenario 2: insertion at the end of the previous inserted into node](#22-scenario-2-insertion-at-the-end-of-the-previous-inserted-into-node)
@@ -33,7 +33,11 @@ Inserting content into a page entails creating and modifying nodes inside a page
       - [2.6.1 Test 1](#261-test-1)
       - [2.6.2 Test 2](#262-test-2)
     - [2.7 Scenario 7: insertion inside a node](#27-scenario-7-insertion-inside-a-node)
-      - [2.7.1 Test](#271-test)
+      - [2.7.1 Test 1](#271-test-1)
+      - [2.7.2 Test 2](#272-test-2)
+        - [Insertion 1](#insertion-1)
+        - [Insertion 2](#insertion-2)
+        - [Insertion 3](#insertion-3)
     - [2.8 Scenario 8: insertion inside a node](#28-scenario-8-insertion-inside-a-node)
       - [2.8.1 Test 1](#281-test-1)
       - [2.8.2 Test 2](#282-test-2)
@@ -466,7 +470,7 @@ Get the second section of the original node.
 2. Insert the second half of the original node into the tree/piece table.
 3. Insert the new content into the tree/piece table.
 
-#### 2.7.1 Test
+#### 2.7.1 Test 1
 
 **Tree**:
 
@@ -488,6 +492,43 @@ Get the second section of the original node.
 **Resulting buffers**:
 
 0. `"a b c \n d e f g h i j \n k l _ _"`
+
+#### 2.7.2 Test 2
+
+This test addresses a bug discovered during the testing of the markdown editor. The prior behaviour for inserting content into a node was to:
+
+1. Split the nodes.
+2. Replace the old node with the first new sub-node.
+3. Insert the second new sub-node into the red-black tree.
+4. Insert the new content into the red-black tree.
+
+Sometimes, splitting a node would cause the `leftCharCount` and `leftLineFeedCount` of the parent nodes to be incorrect. This would typically occur when insertions had prior to the current insertion (the insertions were also prior to the current insertion location).
+
+Original output:
+
+![Screenshot of the original text](./insert.ts-images/2.7.2-original_text.jpg)
+
+##### Insertion 1
+
+Insert `"a"` into `line: 0, column: 1`.
+
+![Screenshot of the text after the first insertion](./insert.ts-images/2.7.2-insertion1.jpg)
+
+##### Insertion 2
+
+Insert `"a"` into `line: 1, column: 1`.
+
+![Screenshot of the text after the second insertion](./insert.ts-images/2.7.2-insertion2.jpg)
+
+##### Insertion 3
+
+Insert `"a"` into `line: 2, column: 1`.
+
+![Screenshot of the text after the third insertion](./insert.ts-images/2.7.2-insertion3.jpg)
+
+A typical failure looks like:
+
+![Screenshot of a typical failure after the third insertion](./insert.ts-images/2.7.2-insertion3-failure.jpg)
 
 ### 2.8 Scenario 8: insertion inside a node
 
