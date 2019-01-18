@@ -32,6 +32,7 @@ Inserting content into a page entails creating and modifying nodes inside a page
     - [2.6 Scenario 6: insertion at the start of the content](#26-scenario-6-insertion-at-the-start-of-the-content)
       - [2.6.1 Test 1](#261-test-1)
       - [2.6.2 Test 2](#262-test-2)
+      - [2.6.3 Test 3](#263-test-3)
     - [2.7 Scenario 7: insertion inside a node](#27-scenario-7-insertion-inside-a-node)
       - [2.7.1 Test 1](#271-test-1)
       - [2.7.2 Test 2](#272-test-2)
@@ -449,6 +450,82 @@ Operations performed:
 
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"e f _ _ _ _ _ _"`
+
+#### 2.6.3 Test 3
+
+This test addresses a bug discovered during the testing of the markdown editor.
+
+The following HTML renders to the markdown:
+
+``` HTML
+<span editornodetype="MarkdownStyling">_</span>
+<span editornodetype="Styling" style="font-style:italic">
+  <span offset={178} editornodetype="Content">Quote</span>
+</span>
+```
+
+``` markdown
+_Quote_
+```
+
+In such cases, inserting content between `"_"` and `"Q"` would require inserting the content such that the result is:
+
+``` HTML
+<span editornodetype="MarkdownStyling">_</span>
+<span editornodetype="Styling" style="font-style:italic">
+  <span offset={178} editornodetype="Content">a</span>
+  <span offset={179} editornodetype="Content">Quote</span>
+</span>
+```
+
+for the markdown
+
+``` markdown
+_aQuote_
+```
+
+However, the behaviour present at the time meant that the following would occur:
+
+``` HTML
+<span offset={178} editornodetype="Content">a</span>
+<span editornodetype="MarkdownStyling">_</span>
+<span editornodetype="Styling" style="font-style:italic">
+  <span offset={179} editornodetype="Content">Quote</span>
+</span>
+```
+
+for the markdown
+
+``` markdown
+a_Quote_
+```
+
+Purely based on the offset of the content, `"a"` was inserted at the correct location. To prevent this, code was implemented to:
+
+1. Detect if the node prior (`<span editornodetype="MarkdownStyling">_</span>`) to the node which contains the desired offset (`<span offset={179} editornodetype="Content">Quote</span>`) has a `editornodetype` attribute which is not `EditorNodeType.Content` or `EditorNodeType.Sentinel`.
+2. If the node prior is not `EditorNodeType.Content` or `EditorNodeType.Sentinel`, then insert **immediately after** the prior node.
+
+This led to the discovery of a case where the existing functionality to insert a node after a specific node was flawed. The proper behaviour is as below:
+
+**Inserting a node after the root leads to the node being placed on the left of the next node.**
+
+![Inserting a node after the root leads to the node being placed on the left of the next node.](./insert.ts-images/2.6.3-next-is-left.svg)
+
+**Inserting a node after the root leads to the node being placed on the right of the node to insert after.**
+
+![Inserting a node after the root leads to the node being placed on the right of the node to insert after.](./insert.ts-images/2.6.3-next-is-right.svg)
+
+The test is as follows:
+
+Text is inserted between `"_"` and `"Quote"`, as seen below:
+
+_Before_:
+
+![Before inserting content](./insert.ts-images/2.6.3-before.jpg)
+
+_After__:
+
+![After inserting content](./insert.ts-images/2.6.3-after.jpg)
 
 ### 2.7 Scenario 7: insertion inside a node
 
