@@ -22,4 +22,4 @@ This implementation of inserting nodes is based on [Introduction to Algorithms T
 
 ## 1.3 Greater than insertion
 
-![Insertion test case for greater than](structureTree/insert.ts/1.3-1.3-greater-than.svg)
+![Insertion test case for greater than](structureTree/insert.ts/1.3-greater-than.svg)
