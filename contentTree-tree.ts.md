@@ -15,7 +15,7 @@ This module contains functions and objects which are not specific to either dele
 
 The tree on which the tests runs on is:
 
-![final tree](tree.ts-images/final-tree.svg)
+![final tree](tree/tree.ts/final-tree.svg)
 
 ## 1. `findNodeAtOffset`
 
@@ -71,12 +71,12 @@ In this test, `node 7` is "added" to the tree. Using `recomputeTreeMetadata` on 
 
 In this test, `node 5` is "added" to the tree. Thus, the tree prior to `recomputeTreeMetadata` is:
 
-![Tree before adding node 5](tree.ts-images/4.2-tree-before.svg)
+![Tree before adding node 5](tree/tree.ts/4.2-tree-before.svg)
 
 `Node 6` has a `leftCharCount` of `12`.
 
 The tree after adding `node 5`, where `node 5` has a `lineFeedCount` of `5` is:
 
-![final tree](tree.ts-images/final-tree.svg)
+![final tree](tree/tree.ts/final-tree.svg)
 
 `Node 6` will have a `leftLineFeedCount` which is `5`.

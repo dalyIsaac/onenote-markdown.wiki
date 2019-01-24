@@ -38,11 +38,11 @@ The node `4` is the newly inserted node.
 
 ### 1.1.1 Right red uncle case
 
-![Right red uncle case](tree-insert.ts/1.1.1-right-red-uncle.svg)
+![Right red uncle case](tree/insert.ts/1.1.1-right-red-uncle.svg)
 
 ### 1.1.2 Left red uncle case
 
-![Left red uncle case](tree-insert.ts/1.1.2-left-red-uncle.svg)
+![Left red uncle case](tree/insert.ts/1.1.2-left-red-uncle.svg)
 
 ## 1.2 Black uncle cases
 
@@ -53,29 +53,29 @@ The node `x` is the newly inserted node.
 1. Right rotate `g`
 2. Swap colors of `g` and `p`
 
-![Left left black uncle case](tree-insert.ts/1.2.1-left-left.svg)
+![Left left black uncle case](tree/insert.ts/1.2.1-left-left.svg)
 
 ### 1.2.2 Left right case
 
 1. Left rotate `g`
 2. Apply left left case
 
-![Left right black uncle case](tree-insert.ts/1.2.2-left-right.svg)
+![Left right black uncle case](tree/insert.ts/1.2.2-left-right.svg)
 
 ### 1.2.3 Right right case
 
 1. Left rotate `g`
 2. Swap colors of `g` and `p`
 
-![Right right black uncle case](tree-insert.ts/1.2.3-right-right.svg)
+![Right right black uncle case](tree/insert.ts/1.2.3-right-right.svg)
 
 ### 1.2.4 Right left case
 
 1. Right rotate `p`
 2. Apply right right case
 
-![Right left black uncle case](tree-insert.ts/1.2.4-right-left.svg)
+![Right left black uncle case](tree/insert.ts/1.2.4-right-left.svg)
 
 # 1.3 The inserted node is the root
 
-![The inserted node is the root](tree-insert.ts/1.3-insert-root.svg)
+![The inserted node is the root](tree/insert.ts/1.3-insert-root.svg)

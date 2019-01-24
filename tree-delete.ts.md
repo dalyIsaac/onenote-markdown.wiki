@@ -35,7 +35,7 @@ Deleting nodes is straightforward, and is an implementation of the red-black `de
 
 ### 1.1 Scenario 1: simple case
 
-![Simple delete case](tree-delete.ts/1.1-simple.svg)
+![Simple delete case](tree/delete.ts/1.1-simple.svg)
 
 ### 1.2 Sibling `s` is black, and at least one of `s`'s children is red
 
@@ -43,43 +43,43 @@ Deleting nodes is straightforward, and is an implementation of the red-black `de
 
 `s` is the right child of its parent, and `r` is the right child of `s`, or both children of `s` are red.
 
-![Right right case](tree-delete.ts/1.2.1-right-right.svg)
+![Right right case](tree/delete.ts/1.2.1-right-right.svg)
 
 #### 1.2.2 Scenario 3: right left case
 
 `s` is the right child of its parent, and `r` is the left child of `s`.
 
-![Right left case](tree-delete.ts/1.2.2-right-left.svg)
+![Right left case](tree/delete.ts/1.2.2-right-left.svg)
 
 #### 1.2.3 Scenario 4: left left case
 
 `s` is the left child of its parent, and `r` is the left child of `s`, or both children of `s` are red.
 
-![Left left case](tree-delete.ts/1.2.3-left-left.svg)
+![Left left case](tree/delete.ts/1.2.3-left-left.svg)
 
 #### 1.2.4 Scenario 5: left right case
 
 `s` is the left child of its parent, and `r` is the right child.
 
-![Left right case](tree-delete.ts/1.2.4-left-right.svg)
+![Left right case](tree/delete.ts/1.2.4-left-right.svg)
 
 ### 1.3 Scenario 6: sibling `s` is black, and both its children are black
 
 1. Perform recoloring.
 2. Recur for the parent if the parent is black
 
-![Black sibling with black children case](tree-delete.ts/1.3-black.svg)
+![Black sibling with black children case](tree/delete.ts/1.3-black.svg)
 
 ### 1.4 Sibling `s` is red
 
 #### 1.4.1 Scenario 7: sibling `s` is the right child of its parent
 
-![Sibling s is the right child of its parent](tree-delete.ts/1.4.1-s-right.svg)
+![Sibling s is the right child of its parent](tree/delete.ts/1.4.1-s-right.svg)
 
 #### 1.4.2 Scenario 8: sibling `s` is the left child of its parent
 
-![Sibling s is the left child of its parent](tree-delete.ts/1.4.2-s-left.svg)
+![Sibling s is the left child of its parent](tree/delete.ts/1.4.2-s-left.svg)
 
 ### 1.5 Scenario 9: delete the root
 
-![Deleting the root](tree-delete.ts/1.5-root.svg)
+![Deleting the root](tree/delete.ts/1.5-root.svg)
