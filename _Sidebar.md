@@ -15,9 +15,10 @@
     - `./contentTree`
       - [createNewPage.ts](createNewPage.ts)
       - [tree.ts](contentTree-tree.ts)
-      - [insert.ts](insert.ts)
+      - [insert.ts](contentTree-insert.ts)
       - [delete.ts](delete.ts)
       - [node.ts](node.ts)
     - `./tree`
       - [rotate.ts](rotate.ts)
       - [tree.ts](tree-tree.ts)
+      - [insert.ts](tree-insert.ts)
