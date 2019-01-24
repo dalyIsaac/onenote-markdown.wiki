@@ -19,7 +19,7 @@
       - [delete.ts](delete.ts)
       - [node.ts](node.ts)
     - `./structureTree`
-      - [insert.ts](structureTree/insert.ts)
+      - [insert.ts](structureTree-insert.ts)
     - `./tree`
       - [rotate.ts](rotate.ts)
       - [tree.ts](tree-tree.ts)
