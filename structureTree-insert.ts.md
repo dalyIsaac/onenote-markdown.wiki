@@ -14,12 +14,12 @@ This implementation of inserting nodes is based on [Introduction to Algorithms T
 
 ## 1.1 Less than insertion
 
-![Insertion test case for less than](structureTree-insert.ts/1.1-less-than.svg)
+![Insertion test case for less than](structureTree/insert.ts/1.1-less-than.svg)
 
 ## 1.2 Less than or equal insertion
 
-![Insertion test case for less than or equal](structureTree-insert.ts/1.2-less-than-equal.svg)
+![Insertion test case for less than or equal](structureTree/insert.ts/1.2-less-than-equal.svg)
 
 ## 1.3 Greater than insertion
 
-![Insertion test case for greater than](structureTree-insert.ts/1.3-1.3-greater-than.svg)
+![Insertion test case for greater than](structureTree/insert.ts/1.3-1.3-greater-than.svg)
