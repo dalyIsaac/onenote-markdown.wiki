@@ -71,7 +71,7 @@ Operations performed:
 
 **Tree**:
 
-![1.1.1 test initial tree](contentTree-insert.ts/1.1.1-tree.svg)
+![1.1.1 test initial tree](contentTree/insert.ts/1.1.1-tree.svg)
 
 **Buffers**:
 
@@ -86,7 +86,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.1.1 test resulting final tree](contentTree-insert.ts/1.1.1-final-tree.svg)
+![1.1.1 test resulting final tree](contentTree/insert.ts/1.1.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -107,7 +107,7 @@ Operations performed:
 
 **Tree**:
 
-![1.2.1 test initial tree](contentTree-insert.ts/1.2.1-tree.svg)
+![1.2.1 test initial tree](contentTree/insert.ts/1.2.1-tree.svg)
 
 **Buffers**:
 
@@ -122,7 +122,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.2.1 test resulting final tree](contentTree-insert.ts/1.2.1-final-tree.svg)
+![1.2.1 test resulting final tree](contentTree/insert.ts/1.2.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -144,7 +144,7 @@ Operations performed:
 
 **Tree**:
 
-![1.3.1 test initial tree](contentTree-insert.ts/1.3.1-tree.svg)
+![1.3.1 test initial tree](contentTree/insert.ts/1.3.1-tree.svg)
 
 **Buffers**:
 
@@ -160,7 +160,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.3.1 test resulting final tree](contentTree-insert.ts/1.3.1-final-tree.svg)
+![1.3.1 test resulting final tree](contentTree/insert.ts/1.3.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -171,7 +171,7 @@ Operations performed:
 
 **Tree**:
 
-![1.3.2 test initial tree](contentTree-insert.ts/1.3.2-tree.svg)
+![1.3.2 test initial tree](contentTree/insert.ts/1.3.2-tree.svg)
 
 **Buffers**:
 
@@ -187,7 +187,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.3.2 test resulting final tree](contentTree-insert.ts/1.3.2-final-tree.svg)
+![1.3.2 test resulting final tree](contentTree/insert.ts/1.3.2-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -217,7 +217,7 @@ Operations performed:
 
 **Tree**:
 
-![1.4.1 test initial tree](contentTree-insert.ts/1.4.1-tree.svg)
+![1.4.1 test initial tree](contentTree/insert.ts/1.4.1-tree.svg)
 
 **Buffers**:
 
@@ -233,7 +233,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.4.1 test resulting final tree](contentTree-insert.ts/1.4.1-final-tree.svg)
+![1.4.1 test resulting final tree](contentTree/insert.ts/1.4.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -245,7 +245,7 @@ Operations performed:
 
 **Tree**:
 
-![1.4.2 test initial tree](contentTree-insert.ts/1.4.2-tree.svg)
+![1.4.2 test initial tree](contentTree/insert.ts/1.4.2-tree.svg)
 
 **Buffers**:
 
@@ -260,7 +260,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.4.2 test resulting final tree](contentTree-insert.ts/1.4.2-final-tree.svg)
+![1.4.2 test resulting final tree](contentTree/insert.ts/1.4.2-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -282,7 +282,7 @@ Operations performed:
 
 **Tree**:
 
-![1.5.1 test initial tree](contentTree-insert.ts/1.5.1-tree.svg)
+![1.5.1 test initial tree](contentTree/insert.ts/1.5.1-tree.svg)
 
 **Buffers**:
 
@@ -298,7 +298,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.5.1 test resulting final tree](contentTree-insert.ts/1.5.1-final-tree.svg)
+![1.5.1 test resulting final tree](contentTree/insert.ts/1.5.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -328,7 +328,7 @@ Operations performed:
 
 **Tree**:
 
-![1.6.1 test initial tree](contentTree-insert.ts/1.6.1-tree.svg)
+![1.6.1 test initial tree](contentTree/insert.ts/1.6.1-tree.svg)
 
 **Buffers**:
 
@@ -343,7 +343,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.6.1 test resulting final tree](contentTree-insert.ts/1.6.1-final-tree.svg)
+![1.6.1 test resulting final tree](contentTree/insert.ts/1.6.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -354,7 +354,7 @@ Operations performed:
 
 **Tree**
 
-![1.6.2 test initial tree](contentTree-insert.ts/1.6.2-tree.svg)
+![1.6.2 test initial tree](contentTree/insert.ts/1.6.2-tree.svg)
 
 **Buffers**:
 
@@ -369,7 +369,7 @@ Operations performed:
 
 **Resulting tree**:
 
-![1.6.2 test resulting final tree](contentTree-insert.ts/1.6.2-final-tree.svg)
+![1.6.2 test resulting final tree](contentTree/insert.ts/1.6.2-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -434,11 +434,11 @@ This led to the discovery of a case where the existing functionality to insert a
 
 **Inserting a node after the root leads to the node being placed on the left of the next node.**
 
-![Inserting a node after the root leads to the node being placed on the left of the next node.](./contentTree-insert.ts/1.6.3-next-is-left.svg)
+![Inserting a node after the root leads to the node being placed on the left of the next node.](./contentTree/insert.ts/1.6.3-next-is-left.svg)
 
 **Inserting a node after the root leads to the node being placed on the right of the node to insert after.**
 
-![Inserting a node after the root leads to the node being placed on the right of the node to insert after.](./contentTree-insert.ts/1.6.3-next-is-right.svg)
+![Inserting a node after the root leads to the node being placed on the right of the node to insert after.](./contentTree/insert.ts/1.6.3-next-is-right.svg)
 
 The test is as follows:
 
@@ -446,11 +446,11 @@ Text is inserted between `"_"` and `"Quote"`, as seen below:
 
 _Before_:
 
-![Before inserting content](./contentTree-insert.ts/1.6.3-before.jpg)
+![Before inserting content](./contentTree/insert.ts/1.6.3-before.jpg)
 
 _After__:
 
-![After inserting content](./contentTree-insert.ts/1.6.3-after.jpg)
+![After inserting content](./contentTree/insert.ts/1.6.3-after.jpg)
 
 ## 1.7 Scenario 7: insertion inside a node
 
@@ -476,7 +476,7 @@ Get the second section of the original node.
 
 **Tree**:
 
-![1.7.1 test initial tree](contentTree-insert.ts/1.7.1-tree.svg)
+![1.7.1 test initial tree](contentTree/insert.ts/1.7.1-tree.svg)
 
 **Buffers**:
 
@@ -489,7 +489,7 @@ Get the second section of the original node.
 
 **Resulting tree**:
 
-![1.7.1 test resulting final tree](contentTree-insert.ts/1.7.1-final-tree.svg)
+![1.7.1 test resulting final tree](contentTree/insert.ts/1.7.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -508,29 +508,29 @@ Sometimes, splitting a node would cause the `leftCharCount` and `leftLineFeedCou
 
 Original output:
 
-![Screenshot of the original text](./contentTree-insert.ts/1.7.2-original_text.jpg)
+![Screenshot of the original text](./contentTree/insert.ts/1.7.2-original_text.jpg)
 
 #### Insertion 1
 
 Insert `"a"` into `line: 0, column: 1`.
 
-![Screenshot of the text after the first insertion](./contentTree-insert.ts/1.7.2-insertion1.jpg)
+![Screenshot of the text after the first insertion](./contentTree/insert.ts/1.7.2-insertion1.jpg)
 
 #### Insertion 2
 
 Insert `"a"` into `line: 1, column: 1`.
 
-![Screenshot of the text after the second insertion](./contentTree-insert.ts/1.7.2-insertion2.jpg)
+![Screenshot of the text after the second insertion](./contentTree/insert.ts/1.7.2-insertion2.jpg)
 
 #### Insertion 3
 
 Insert `"a"` into `line: 2, column: 1`.
 
-![Screenshot of the text after the third insertion](./contentTree-insert.ts/1.7.2-insertion3.jpg)
+![Screenshot of the text after the third insertion](./contentTree/insert.ts/1.7.2-insertion3.jpg)
 
 A typical failure looks like:
 
-![Screenshot of a typical failure after the third insertion](./contentTree-insert.ts/1.7.2-insertion3-failure.jpg)
+![Screenshot of a typical failure after the third insertion](./contentTree/insert.ts/1.7.2-insertion3-failure.jpg)
 
 ## 1.8 Scenario 8: insertion inside a node
 
@@ -562,7 +562,7 @@ Get the second section of the original node.
 
 **Tree**:
 
-![1.8.1 test initial tree](contentTree-insert.ts/1.8.1-tree.svg)
+![1.8.1 test initial tree](contentTree/insert.ts/1.8.1-tree.svg)
 
 **Buffers**:
 
@@ -577,7 +577,7 @@ Get the second section of the original node.
 
 **Resulting tree**:
 
-![1.8.1 test resulting final tree](contentTree-insert.ts/1.8.1-final-tree.svg)
+![1.8.1 test resulting final tree](contentTree/insert.ts/1.8.1-final-tree.svg)
 
 **Resulting buffers**:
 
@@ -588,7 +588,7 @@ Get the second section of the original node.
 
 **Tree**:
 
-![1.8.2 test initial tree](contentTree-insert.ts/1.8.2-tree.svg)
+![1.8.2 test initial tree](contentTree/insert.ts/1.8.2-tree.svg)
 
 **Buffers**:
 
@@ -603,7 +603,7 @@ Get the second section of the original node.
 
 **Resulting tree**:
 
-![1.8.2 test resulting final tree](contentTree-insert.ts/1.8.2-final-tree.svg)
+![1.8.2 test resulting final tree](contentTree/insert.ts/1.8.2-final-tree.svg)
 
 **Resulting buffers**:
 

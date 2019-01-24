@@ -79,105 +79,105 @@ The implementation for inserting content relies on a custom model. There are eig
 
 ##### 1.1.1.1 Test 1
 
-![Scenario 1a tree test 1](contentTree-delete.ts/2-1-1-1.svg)
+![Scenario 1a tree test 1](contentTree/delete.ts/2-1-1-1.svg)
 
 ##### 1.1.1.2 Test 2
 
-![Scenario 1a tree test 2](contentTree-delete.ts/2-1-1-2.svg)
+![Scenario 1a tree test 2](contentTree/delete.ts/2-1-1-2.svg)
 
 ##### 1.1.1.3 Test 3
 
-![Scenario 1a tree test 3](contentTree-delete.ts/2-1-1-3.svg)
+![Scenario 1a tree test 3](contentTree/delete.ts/2-1-1-3.svg)
 
 ##### 1.1.1.3 Test 4
 
-![Scenario 1a tree test 4](contentTree-delete.ts/2-1-1-4.svg)
+![Scenario 1a tree test 4](contentTree/delete.ts/2-1-1-4.svg)
 
 #### 1.1.2 Scenario 1b: delete from the start of a node to a point in the node
 
 ##### 1.1.2.1 Test 1
 
-![Scenario 1b tree test 1](contentTree-delete.ts/2-1-2-1.svg)
+![Scenario 1b tree test 1](contentTree/delete.ts/2-1-2-1.svg)
 
 ##### 1.1.2.2 Test 2
 
-![Scenario 1b tree test 2](contentTree-delete.ts/2-1-2-2.svg)
+![Scenario 1b tree test 2](contentTree/delete.ts/2-1-2-2.svg)
 
 ##### 1.1.2.2 Test 3
 
-![Scenario 1b tree test 3](contentTree-delete.ts/2-1-2-3.svg)
+![Scenario 1b tree test 3](contentTree/delete.ts/2-1-2-3.svg)
 
 ##### 1.1.2.2 Test 4
 
-![Scenario 1b tree test 4](contentTree-delete.ts/2-1-2-4.svg)
+![Scenario 1b tree test 4](contentTree/delete.ts/2-1-2-4.svg)
 
 ##### 1.1.2.2 Test 5
 
-![Scenario 1b tree test 5](contentTree-delete.ts/2-1-2-5.svg)
+![Scenario 1b tree test 5](contentTree/delete.ts/2-1-2-5.svg)
 
 ##### 1.1.2.2 Test 6
 
-![Scenario 1b tree test 6](contentTree-delete.ts/2-1-2-6.svg)
+![Scenario 1b tree test 6](contentTree/delete.ts/2-1-2-6.svg)
 
 #### 1.1.3 Scenario 1c: delete from a point in a node to the end of the node
 
 ##### 1.1.3.1 Test 1
 
-![Scenario 1c tree test 1](contentTree-delete.ts/2-1-3-1.svg)
+![Scenario 1c tree test 1](contentTree/delete.ts/2-1-3-1.svg)
 
 ##### 1.1.3.2 Test 2
 
-![Scenario 1c tree test 2](contentTree-delete.ts/2-1-3-2.svg)
+![Scenario 1c tree test 2](contentTree/delete.ts/2-1-3-2.svg)
 
 ##### 1.1.3.3 Test 3
 
-![Scenario 1c tree test 3](contentTree-delete.ts/2-1-3-3.svg)
+![Scenario 1c tree test 3](contentTree/delete.ts/2-1-3-3.svg)
 
 ##### 1.1.3.4 Test 4
 
-![Scenario 1c tree test 4](contentTree-delete.ts/2-1-3-4.svg)
+![Scenario 1c tree test 4](contentTree/delete.ts/2-1-3-4.svg)
 
 ##### 1.1.3.5 Test 5
 
-![Scenario 1c tree test 5](contentTree-delete.ts/2-1-3-5.svg)
+![Scenario 1c tree test 5](contentTree/delete.ts/2-1-3-5.svg)
 
 ##### 1.1.3.6 Test 6
 
-![Scenario 1c tree test 6](contentTree-delete.ts/2-1-3-6.svg)
+![Scenario 1c tree test 6](contentTree/delete.ts/2-1-3-6.svg)
 
 ##### 1.1.3.7 Test 7
 
-![Scenario 1c tree test 7](contentTree-delete.ts/2-1-3-7.svg)
+![Scenario 1c tree test 7](contentTree/delete.ts/2-1-3-7.svg)
 
 #### 1.1.4 Scenario 1d: delete from a point in a node to another point in the node
 
 ##### 1.1.4.1 Test 1
 
-![Scenario 1d tree test 1](contentTree-delete.ts/2-1-4-1.svg)
+![Scenario 1d tree test 1](contentTree/delete.ts/2-1-4-1.svg)
 
 ##### 1.1.4.2 Test 2
 
-![Scenario 1d tree test 2](contentTree-delete.ts/2-1-4-2.svg)
+![Scenario 1d tree test 2](contentTree/delete.ts/2-1-4-2.svg)
 
 ##### 1.1.4.3 Test 3
 
-![Scenario 1d tree test 3](contentTree-delete.ts/2-1-4-3.svg)
+![Scenario 1d tree test 3](contentTree/delete.ts/2-1-4-3.svg)
 
 ##### 1.1.4.4 Test 4
 
-![Scenario 1d tree test 4](contentTree-delete.ts/2-1-4-4.svg)
+![Scenario 1d tree test 4](contentTree/delete.ts/2-1-4-4.svg)
 
 ##### 1.1.4.5 Test 5
 
-![Scenario 1d tree test 5](contentTree-delete.ts/2-1-4-5.svg)
+![Scenario 1d tree test 5](contentTree/delete.ts/2-1-4-5.svg)
 
 ##### 1.1.4.6 Test 6
 
-![Scenario 1d tree test 6](contentTree-delete.ts/2-1-4-6.svg)
+![Scenario 1d tree test 6](contentTree/delete.ts/2-1-4-6.svg)
 
 ##### 1.1.4.7 Test 7
 
-![Scenario 1d tree test 7](contentTree-delete.ts/2-1-4-7.svg)
+![Scenario 1d tree test 7](contentTree/delete.ts/2-1-4-7.svg)
 
 ### 1.2 Scenario 2: delete across multiple nodes
 
@@ -200,7 +200,7 @@ Rage, rage against the dying of the light.
 
 **Tree**:
 
-![Scenario 2 base tree](contentTree-delete.ts/test-tree.svg)
+![Scenario 2 base tree](contentTree/delete.ts/test-tree.svg)
 
 Notes for the tests below:
 
@@ -214,98 +214,98 @@ Notes for the tests below:
 
 ##### 1.2.1.1 Test 1
 
-![Scenario 2a test 1](contentTree-delete.ts/2-2-1-1.svg)
+![Scenario 2a test 1](contentTree/delete.ts/2-2-1-1.svg)
 
 ##### 1.2.1.2 Test 2
 
-![Scenario 2a test 2](contentTree-delete.ts/2-2-1-2.svg)
+![Scenario 2a test 2](contentTree/delete.ts/2-2-1-2.svg)
 
 ##### 1.2.1.3 Test 3
 
-![Scenario 2a test 3](contentTree-delete.ts/2-2-1-3.svg)
+![Scenario 2a test 3](contentTree/delete.ts/2-2-1-3.svg)
 
 ##### 1.2.1.4 Test 4
 
-![Scenario 2a test 4](contentTree-delete.ts/2-2-1-4.svg)
+![Scenario 2a test 4](contentTree/delete.ts/2-2-1-4.svg)
 
 ##### 1.2.1.5 Test 5
 
-![Scenario 2a test 5](contentTree-delete.ts/2-2-1-5.svg)
+![Scenario 2a test 5](contentTree/delete.ts/2-2-1-5.svg)
 
 ##### 1.2.1.6 Test 6
 
-![Scenario 2a test 6](contentTree-delete.ts/2-2-1-6.svg)
+![Scenario 2a test 6](contentTree/delete.ts/2-2-1-6.svg)
 
 ##### 1.2.1.7 Test 7
 
-![Scenario 2a test 7](contentTree-delete.ts/2-2-1-7.svg)
+![Scenario 2a test 7](contentTree/delete.ts/2-2-1-7.svg)
 
 ##### 1.2.1.8 Test 8
 
-![Scenario 2a test 8](contentTree-delete.ts/2-2-1-8.svg)
+![Scenario 2a test 8](contentTree/delete.ts/2-2-1-8.svg)
 
 #### 1.2.2 Scenario 2b: delete from the start of a node to a point in a node
 
 ##### 1.2.2.1 Test 1
 
-![Scenario 2b test 1](contentTree-delete.ts/2-2-2-1.svg)
+![Scenario 2b test 1](contentTree/delete.ts/2-2-2-1.svg)
 
 ##### 1.2.2.2 Test 2
 
-![Scenario 2b test 2](contentTree-delete.ts/2-2-2-2.svg)
+![Scenario 2b test 2](contentTree/delete.ts/2-2-2-2.svg)
 
 ##### 1.2.2.3 Test 3
 
-![Scenario 2b test 3](contentTree-delete.ts/2-2-2-3.svg)
+![Scenario 2b test 3](contentTree/delete.ts/2-2-2-3.svg)
 
 ##### 1.2.2.4 Test 4
 
-![Scenario 2b test 4](contentTree-delete.ts/2-2-2-4.svg)
+![Scenario 2b test 4](contentTree/delete.ts/2-2-2-4.svg)
 
 #### 1.2.3 Scenario 2c: delete from a point in a node to the end of another node
 
 ##### 1.2.3.1 Test 1
 
-![Scenario 2c test 1](contentTree-delete.ts/2-2-3-1.svg)
+![Scenario 2c test 1](contentTree/delete.ts/2-2-3-1.svg)
 
 ##### 1.2.3.2 Test 2
 
-![Scenario 2c test 2](contentTree-delete.ts/2-2-3-2.svg)
+![Scenario 2c test 2](contentTree/delete.ts/2-2-3-2.svg)
 
 ##### 1.2.3.3 Test 3
 
-![Scenario 2c test 3](contentTree-delete.ts/2-2-3-3.svg)
+![Scenario 2c test 3](contentTree/delete.ts/2-2-3-3.svg)
 
 ##### 1.2.3.4 Test 4
 
-![Scenario 2c test 4](contentTree-delete.ts/2-2-3-4.svg)
+![Scenario 2c test 4](contentTree/delete.ts/2-2-3-4.svg)
 
 ##### 1.2.3.5 Test 5
 
-![Scenario 2c test 5](contentTree-delete.ts/2-2-3-5.svg)
+![Scenario 2c test 5](contentTree/delete.ts/2-2-3-5.svg)
 
 ##### 1.2.3.6 Test 6
 
-![Scenario 2c test 6](contentTree-delete.ts/2-2-3-6.svg)
+![Scenario 2c test 6](contentTree/delete.ts/2-2-3-6.svg)
 
 #### 1.2.4 Scenario 2d: delete from a point in a node to a point in another node
 
 ##### 1.2.4.1 Test 1
 
-![Scenario 2d test 1](contentTree-delete.ts/2-2-4-1.svg)
+![Scenario 2d test 1](contentTree/delete.ts/2-2-4-1.svg)
 
 ##### 1.2.4.2 Test 2
 
-![Scenario 2d test ](contentTree-delete.ts/2-2-4-2.svg)
+![Scenario 2d test ](contentTree/delete.ts/2-2-4-2.svg)
 
 ##### 1.2.4.3 Test 3
 
-![Scenario 2d test 3](contentTree-delete.ts/2-2-4-3.svg)
+![Scenario 2d test 3](contentTree/delete.ts/2-2-4-3.svg)
 
 ##### 1.2.4.4 Test 4
 
-![Scenario 2d test 4](contentTree-delete.ts/2-2-4-4.svg)
+![Scenario 2d test 4](contentTree/delete.ts/2-2-4-4.svg)
 
 ##### 1.2.4.5 Test 5
 
-![Scenario 2d test 5](contentTree-delete.ts/2-2-4-5.svg)
+![Scenario 2d test 5](contentTree/delete.ts/2-2-4-5.svg)
