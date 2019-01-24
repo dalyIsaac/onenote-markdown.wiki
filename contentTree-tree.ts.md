@@ -1,4 +1,4 @@
-This module contains functions and objects which are not specific to either deletion or insertion of nodes/content.
+This module contains functions and objects which are not specific to either deletion or insertion of nodes/content, for the content tree.
 
 # Table of Contents
 
@@ -10,8 +10,6 @@ This module contains functions and objects which are not specific to either dele
   - [4. `recomputeTreeMetadata`](#4-recomputetreemetadata)
     - [4.1 Add a node to the end](#41-add-a-node-to-the-end)
     - [4.2 Add a node in the middle](#42-add-a-node-in-the-middle)
-  - [5. `nextNode`](#5-nextnode)
-  - [6. `prevNode`](#6-prevnode)
 
 # Tests
 
@@ -82,11 +80,3 @@ The tree after adding `node 5`, where `node 5` has a `lineFeedCount` of `5` is:
 ![final tree](tree.ts-images/final-tree.svg)
 
 `Node 6` will have a `leftLineFeedCount` which is `5`.
-
-## 5. `nextNode`
-
-This function is used to find the next in-order node from the tree.
-
-## 6. `prevNode`
-
-This function is used to find the previous in-order node from the tree.

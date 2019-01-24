@@ -12,10 +12,12 @@
 - Editor
   - [Page](page)
     - [reducer.ts](Page-reducer.ts)
-    - [tree/createNewPage.ts](createNewPage.ts)
-    - [tree/rotate.ts](rotate.ts)
-    - [tree/tree.ts](tree.ts)
-    - [tree/insert.ts](insert.ts)
-    - [tree/delete.ts](delete.ts)
-    - [tree/node.ts](node.ts)
-    - [tree/parser.ts](parser.ts)
+    - `./contentTree`
+      - [createNewPage.ts](createNewPage.ts)
+      - [tree.ts](contentTree-tree.ts)
+      - [insert.ts](insert.ts)
+      - [delete.ts](delete.ts)
+      - [node.ts](node.ts)
+    - `./tree`
+      - [rotate.ts](rotate.ts)
+      - [tree.ts](tree-tree.ts)
