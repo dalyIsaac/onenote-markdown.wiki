@@ -1,6 +1,6 @@
 This module provides functions and an interface definition for deleting string content from a page.
 
-Deleting content from a page entails creating and modifying nodes inside a page's piece table. The souce code for deleting nodes is based on both the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer) and [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
+Deleting content from a page entails creating and modifying nodes inside a page's piece table. The source code for deleting nodes is based on both the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer) and [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
 
 # Table of Contents
 
