@@ -16,7 +16,7 @@
       - [createNewPage.ts](createNewPage.ts)
       - [tree.ts](contentTree-tree.ts)
       - [insert.ts](contentTree-insert.ts)
-      - [delete.ts](delete.ts)
+      - [delete.ts](contentTree-delete.ts)
       - [node.ts](node.ts)
     - `./structureTree`
       - [insert.ts](structureTree-insert.ts)
