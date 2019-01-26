@@ -3,7 +3,7 @@ The contents for a page is stored in an object containing a piece table. The imp
 - the [Visual Studio Code source code](https://github.com/Microsoft/vscode/tree/master/src/vs/editor/common/model/pieceTreeTextBuffer)
 - this [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation) from the Visual Studio Code team
 - [Data Structures for Text Sequences by Charles Crowley](https://www.cs.unm.edu/~crowley/papers/sds.pdf)
-- [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf)
+- [Introduction to Algorithms Third Edition by CLRS](https://labs.xjtudlc.com/labs/wldmt/reading%20list/books/Algorithms%20and%20optimization/Introduction%20to%20Algorithms.pdf)
 
 Each `PageContent` object contains:
 

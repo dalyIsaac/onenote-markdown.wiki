@@ -1,6 +1,6 @@
 This module provides common functions for inserting into a red-black tree.
 
-Inserting nodes into a red-black tree is based on [Introduction to Algorithms Third Edition by CLRS](https://mcdtu.files.wordpress.com/2017/03/introduction-to-algorithms-3rd-edition-sep-2010.pdf).
+Inserting nodes into a red-black tree is based on [Introduction to Algorithms Third Edition by CLRS](https://labs.xjtudlc.com/labs/wldmt/reading%20list/books/Algorithms%20and%20optimization/Introduction%20to%20Algorithms.pdf).
 
 # Table of Contents
 
