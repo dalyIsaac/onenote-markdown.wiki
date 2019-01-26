@@ -33,6 +33,8 @@ Deleting nodes is straightforward, and is an implementation of the red-black `de
 - Property 2: **the root is black**
 - Property 4: **If a node is red, then both its children are black**
 
+The following tests are duplicated for both `ContentNode` and `StructureNode` objects.
+
 ### 1.1 Scenario 1: simple case
 
 ![Simple delete case](tree/delete.ts/1.1-simple.svg)
