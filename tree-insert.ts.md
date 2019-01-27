@@ -87,3 +87,7 @@ The node `x` is the newly inserted node.
 ## 2.1 Insert the root of the tree
 
 This test case ensures that a node can be inserted into an empty tree. Prior to insertion the `root` of the tree is `-1`, or `EMPTY_TREE_ROOT`. After insertion, it becomes `1`.
+
+After insertion, the tree will look like:
+
+![Tree after insertion](tree/insert.ts/1.3-insert-root.svg)
