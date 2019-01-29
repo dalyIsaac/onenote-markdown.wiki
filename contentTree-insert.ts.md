@@ -31,6 +31,7 @@ Inserting content into a page entails creating and modifying nodes inside a page
   - [1.8 Scenario 8: insertion inside a node](#18-scenario-8-insertion-inside-a-node)
     - [1.8.1 Test 1](#181-test-1)
     - [1.8.2 Test 2](#182-test-2)
+  - [1.9 Scenario 9: insert a node into an empty tree](#19-scenario-9-insert-a-node-into-an-empty-tree)
 
 # 1. Insertion model
 
@@ -609,3 +610,11 @@ Get the second section of the original node.
 
 0. `"a b c \n d _ _ _"` _readonly_
 1. `"b c \n d _ _ _ _"`
+
+## 1.9 Scenario 9: insert a node into an empty tree
+
+Ensures that a node can be inserted into an empty tree.
+
+The resulting tree is:
+
+![1.9 resulting final tree after inserting a node into an empty tree](contentTree/insert.ts/1.9-final-tree.svg)
