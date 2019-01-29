@@ -15,8 +15,6 @@ Inserting nodes into a red-black tree is based on [Introduction to Algorithms Th
     - [1.2.3 Right right case](#123-right-right-case)
     - [1.2.4 Right left case](#124-right-left-case)
   - [1.3 The inserted node is the root](#13-the-inserted-node-is-the-root)
-- [2. `insert`](#2-insert)
-  - [2.1 Insert the root of the tree](#21-insert-the-root-of-the-tree)
 
 _Note: The trees shown below include the full set of metadata in the tests themselves, but are left out of the diagrams._
 
@@ -81,13 +79,3 @@ The node `x` is the newly inserted node.
 ## 1.3 The inserted node is the root
 
 ![The inserted node is the root](tree/insert.ts/1.3-insert-root.svg)
-
-# 2. `insert`
-
-## 2.1 Insert the root of the tree
-
-This test case ensures that a node can be inserted into an empty tree. Prior to insertion the `root` of the tree is `-1`, or `EMPTY_TREE_ROOT`. After insertion, it becomes `1`.
-
-After insertion, the tree will look like:
-
-![Tree after insertion](tree/insert.ts/1.3-insert-root.svg)

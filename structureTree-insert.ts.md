@@ -9,6 +9,7 @@ This implementation of inserting nodes is based on [Introduction to Algorithms T
   - [1.1 Less than insertion - left side](#11-less-than-insertion---left-side)
   - [1.2 Less than insertion - right side](#12-less-than-insertion---right-side)
   - [1.3 Greater than insertion](#13-greater-than-insertion)
+  - [1.4 Insert the root of the tree](#14-insert-the-root-of-the-tree)
 
 # 1. Tests
 
@@ -23,3 +24,11 @@ This implementation of inserting nodes is based on [Introduction to Algorithms T
 ## 1.3 Greater than insertion
 
 ![Insertion test case for greater than](structureTree/insert.ts/1.3-greater-than.svg)
+
+## 1.4 Insert the root of the tree
+
+This test case ensures that a node can be inserted into an empty tree. Prior to insertion the `root` of the tree is `-1`, or `EMPTY_TREE_ROOT`. After insertion, it becomes `1`.
+
+After insertion, the tree will look like:
+
+![Tree after insertion](tree/insert.ts/1.3-insert-root.svg)
