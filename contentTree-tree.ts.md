@@ -10,7 +10,8 @@ This module contains functions and objects which are not specific to either dele
   - [4. `recomputeTreeMetadata`](#4-recomputetreemetadata)
     - [4.1 Add a node to the end](#41-add-a-node-to-the-end)
     - [4.2 Add a node in the middle](#42-add-a-node-in-the-middle)
-    - [4.3 `getNodeContent`](#43-getnodecontent)
+  - [5. `getNodeContent`](#5-getnodecontent)
+  - [6. `getContentBetweenOffsets`](#6-getcontentbetweenoffsets)
 
 # Tests
 
@@ -82,8 +83,18 @@ The tree after adding `node 5`, where `node 5` has a `lineFeedCount` of `5` is:
 
 `Node 6` will have a `leftLineFeedCount` which is `5`.
 
-### 4.3 `getNodeContent`
+## 5. `getNodeContent`
+
+This function is used to get the content of a node from the piece table.
 
 `getNodeContent` is tested on the following tree:
+
+![Tree for which `getNodeContent` is called on.](contentTree/delete.ts/test-tree.svg)
+
+## 6. `getContentBetweenOffsets`
+
+This function is used to get content from the piece table, for the region between the start and end offset.
+
+`getContentBetweenOffsets` is tested on the following tree:
 
 ![Tree for which `getNodeContent` is called on.](contentTree/delete.ts/test-tree.svg)
