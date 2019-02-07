@@ -25,3 +25,4 @@
       - [tree.ts](tree-tree.ts)
       - [insert.ts](tree-insert.ts)
       - [delete.ts](tree-delete.ts)
+      - [parser.ts](tree-parser.ts)
