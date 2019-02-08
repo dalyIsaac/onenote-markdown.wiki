@@ -13,7 +13,7 @@
   - [Page](page)
     - [reducer.ts](Page-reducer.ts)
     - `./compiler`
-      - [compiler.ts](compiler.ts)
+      - [compiler.ts](compiler-compiler.ts)
     - `./contentTree`
       - [createNewPage.ts](createNewPage.ts)
       - [tree.ts](contentTree-tree.ts)
