@@ -1,4 +1,4 @@
-This module contains functions which are used to compile markdown to HTML.
+This module contains functions which are used to compile markdown to HTML. The plugin for the `markdown-it` compiler, which compiles the custom markdown syntax is the default export from `customSyntaxPlugin.ts`.
 
 # Table of Contents
 
