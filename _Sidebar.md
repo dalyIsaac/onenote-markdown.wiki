@@ -1,10 +1,5 @@
 [Home](Home)
 
-**General**
-
-- [Style Guide](Style-Guide)
-- [Folder Structure](Folder-Structure)
-
 **State**
 
 [State Overview](State)
