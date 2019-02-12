@@ -20,6 +20,7 @@ This module contains the `parse` function, which is used to parse HTML content, 
   - [1.14 `h6`](#114-h6)
   - [1.15 Superscript](#115-superscript)
   - [1.16 Subscript](#116-subscript)
+  - [1.17 Line through and underline](#117-line-through-and-underline)
 
 # 1. Tests
 
@@ -445,3 +446,23 @@ The documentation below will show the given HTML, and the HTML rendered.
 <p style="margin-top:0pt;margin-bottom:0pt">
     Subscript x<sub>2</sub>
 </p>
+
+## 1.17 Line through and underline
+
+``` HTML
+<html lang="en-NZ">
+  <head>
+    <title>This is the title</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="created" content="2018-09-03T14:08:00.0000000" />
+  </head>
+  <body data-absolute-enabled="true" style="font-family:Calibri;font-size:11pt">
+    <p id="p:{28216e73-1f0a-05fd-25c5-a04844147e70}{38}" data-id="p:60c45a4d-c9e5-01bd-2ce3-6937733a7742}{11}"
+    style="marin-top:0pt;margin-bottom:0pt">
+      <span style="text-decoration:line-through underline">
+        Underlined and crossed out
+      </span >
+    </p>
+  </body>
+  </html>
+```
