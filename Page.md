@@ -9,7 +9,8 @@ Each `PageContent` object contains:
 
 - a list of buffers
 - the newline format (e.g. CRLF or LF, as a list of the Unicode values)
-- a list of nodes
+- a list of the structure nodes
+- a list of the content nodes
 - the index of the root node
 
 Like the Visual Studio Code implementation, a red-black tree is used to store the nodes to improve inserting, deleting, and finding nodes - for the specifics read their [blog post](https://code.visualstudio.com/blogs/2018/03/23/text-buffer-reimplementation#_finding-a-new-text-buffer-implementation).
@@ -19,6 +20,8 @@ Like the Visual Studio Code implementation, a red-black tree is used to store th
 - [Table of Contents](#table-of-contents)
 - [1. Differences from VSCode](#1-differences-from-vscode)
 - [2. Offsets](#2-offsets)
+- [3. Nodes](#3-nodes)
+  - [3.1 `StructureNode`](#31-structurenode)
 
 # 1. Differences from VSCode
 
@@ -99,3 +102,14 @@ This can cause instances where object references aren't updated - for more see [
 # 2. Offsets
 
 Like the Visual Studio Code implementation, the offset (number) range `{ start: x, end: y }` refers to the range of characters starting from the position `x` to the character before the position `y`.
+
+# 3. Nodes
+
+OneNote HTML contains two types of tag - those with [generated IDs](https://docs.microsoft.com/en-us/graph/onenote-update-page#generated-ids), and those which don't. Tags with IDs are "elements on the page that can be updated" - tags like `p`, `img`, and heading tags. Tags which do not have tags are like `span`, `sup`, or `sub`.
+
+`PageContent` stores all the tags with generated IDs inside `StructureNode`s, as seen in the [`structureModel.ts` file](https://github.com/dalyIsaac/onenote-markdown/blob/master/src/page/structureTree/structureModel.ts). Tags which do not have generated IDs are stored inside `ContentNode`s, as seen in the [`contentModel.ts` file](https://github.com/dalyIsaac/onenote-markdown/blob/master/src/page/contentTree/contentModel.ts).
+Both `StructureNode` and `ContentNode` extend the `Node` interface, and are stored inside a red-black tree. `ContentNode` is used inside a piece table.
+
+## 3.1 `StructureNode`
+
+`StructureNode`s typically contain some text from the piece table. However, `StructureNode`s do not contain the start and end offset of their respective stretch of text, as inserting at the start of the stored content would require updating all the subsequent nodes, reducing the efficiency gained from using a red-black tree. Thus, each `StructureNode` contains the length of the text stored inside. This means that an in-order traversal of the red-black tree will implicitly give the associated text for a `StructureNode`.
