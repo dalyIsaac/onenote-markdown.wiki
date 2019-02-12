@@ -9,6 +9,8 @@
     - [reducer.ts](Page-reducer.ts)
     - `./compiler`
       - [compiler.ts](compiler-compiler.ts)
+    - `./parser`
+      - [parser.ts](parser-parser.ts)
     - `./contentTree`
       - [createNewPage.ts](createNewPage.ts)
       - [tree.ts](contentTree-tree.ts)
@@ -22,4 +24,3 @@
       - [tree.ts](tree-tree.ts)
       - [insert.ts](tree-insert.ts)
       - [delete.ts](tree-delete.ts)
-      - [parser.ts](tree-parser.ts)
