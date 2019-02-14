@@ -32,6 +32,7 @@ Inserting content into a page entails creating and modifying nodes inside a page
     - [1.8.1 Test 1](#181-test-1)
     - [1.8.2 Test 2](#182-test-2)
   - [1.9 Scenario 9: insert a node into an empty tree](#19-scenario-9-insert-a-node-into-an-empty-tree)
+  - [1.10 Ensures that the parent structure node's length gets increased](#110-ensures-that-the-parent-structure-nodes-length-gets-increased)
 
 # 1. Insertion model
 
@@ -618,3 +619,7 @@ Ensures that a node can be inserted into an empty tree.
 The resulting tree is:
 
 ![1.9 resulting final tree after inserting a node into an empty tree](contentTree/insert.ts/1.9-final-tree.svg)
+
+## 1.10 Ensures that the parent structure node's length gets increased
+
+When inserting content into the tree, the `StructureNode` which contains the new content should have it's length updated. This test is based on [Test 1.3](#13-scenario-3-insertion-at-the-end-of-a-node).
