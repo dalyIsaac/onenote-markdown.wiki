@@ -5,7 +5,8 @@ This module contains functions which are used to compile markdown to HTML. The p
 - [Table of Contents](#table-of-contents)
 - [1. Tests](#1-tests)
   - [1.1 Underlined and crossed out edge cases](#11-underlined-and-crossed-out-edge-cases)
-  - [1.2 Unterminated tags](#12-unterminated-tags)
+  - [1.2 Autoclosing unterminated tags](#12-autoclosing-unterminated-tags)
+  - [1.3 Not autoclosing unterminated tags](#13-not-autoclosing-unterminated-tags)
 
 # 1. Tests
 
@@ -37,7 +38,7 @@ The order of `underline` and `line-through` shouldn't matter, thus the following
 {text-decoration:underline line-through}Hello, world!{text-decoration:line-through underline}
 ```
 
-## 1.2 Unterminated tags
+## 1.2 Autoclosing unterminated tags
 
 This test ensures that the following markdown will have unterminated tags terminated.
 
@@ -51,4 +52,20 @@ will compile to:
 
 ``` HTML
 <span style="color:red">Hello<span style="color:green">Hello</span></span>
+```
+
+## 1.3 Not autoclosing unterminated tags
+
+This test ensures that the following markdown will have unterminated tags converted back to text.
+
+i.e. the markdown:
+
+``` text
+{color:red}Hello{color:green}Hello
+```
+
+will compile to:
+
+``` HTML
+{color:red}Hello{color:green}Hello
 ```
