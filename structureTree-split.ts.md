@@ -10,10 +10,13 @@ This module provides the `splitStructure`, which splits a `StructureNode` into t
   - [1.2 Splitting the end of a `StructureNode`](#12-splitting-the-end-of-a-structurenode)
     - [1.2.1 Create a new `StructureNode` after the final `StructureNode`](#121-create-a-new-structurenode-after-the-final-structurenode)
     - [1.2.2 Create a new `StructureNode` after the first `StructureNode`](#122-create-a-new-structurenode-after-the-first-structurenode)
+  - [1.3 Converts the empty `StructureNode` into a `<br />` tag, and removes the paired end tag](#13-converts-the-empty-structurenode-into-a-br--tag-and-removes-the-paired-end-tag)
+    - [1.3.1 Test 1](#131-test-1)
+    - [1.3.2 Test 2](#132-test-2)
 
 # 1. Tests
 
-The following two tests use the OneNote HTML from `parser/parser.test.ts`, from test [1.06 Multiple text tags](parser-parser.ts#106-multiple-text-tags).
+The following four tests use the OneNote HTML from `parser/parser.test.ts`, from test [1.06 Multiple text tags](parser-parser.ts#106-multiple-text-tags) for the initial `PageContent`.
 
 ``` HTML
 <html lang="en-NZ">
@@ -89,3 +92,13 @@ This produces the same red-black tree as [1.1.1 Split the final `StructureNode`]
 This produces the same red-black tree as [1.1.2 Split the first `StructureNode`](#112-split-the-first-structurenode). However, `node 5` has `length: 0`, and `node 1` has `length: 102`.
 
 ![Test 1.2.2 after splitting the `StructureNode`](structureTree/split.ts/1.1.2-final.svg)
+
+## 1.3 Converts the empty `StructureNode` into a `<br />` tag, and removes the paired end tag
+
+### 1.3.1 Test 1
+
+The initial page for this test is based on the expected page from [Test 1.2.1](#121-create-a-new-structurenode-after-the-final-structurenode).
+
+### 1.3.2 Test 2
+
+The initial page for this test is based on the expected page from [Test 1.2.2](#122-create-a-new-structurenode-after-the-first-structurenode).
