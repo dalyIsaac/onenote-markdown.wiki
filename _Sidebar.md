@@ -19,6 +19,7 @@
       - [node.ts](node.ts)
     - `./structureTree`
       - [insert.ts](structureTree-insert.ts)
+      - [split.ts](structureTree-split.ts)
     - `./tree`
       - [rotate.ts](rotate.ts)
       - [tree.ts](tree-tree.ts)
