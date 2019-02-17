@@ -1,0 +1,72 @@
+This module provides the `splitStructure`, which splits a `StructureNode` into two.
+
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
+- [1. Tests](#1-tests)
+  - [1.1 Splitting a populated `StructureNode`](#11-splitting-a-populated-structurenode)
+    - [1.1.1 Split the final `StructureNode`](#111-split-the-final-structurenode)
+    - [1.1.2 Split the first `StructureNode`](#112-split-the-first-structurenode)
+
+# 1. Tests
+
+## 1.1 Splitting a populated `StructureNode`
+
+The following two tests use the OneNote HTML from `parser/parser.test.ts`, from test [1.06 Multiple text tags](parser-parser.ts#106-multiple-text-tags).
+
+``` HTML
+<html lang="en-NZ">
+  <head>
+    <title>This is the title</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="created" content="2018-09-03T14:08:00.0000000" />
+  </head>
+  <body data-absolute-enabled="true" style="font-family:Calibri;font-size:11pt">
+    <p
+      id="p:{6cb59116-8e61-03a9-39ef-edf64004790d}{62}"
+      style="margin-top:0pt;margin-bottom:0pt"
+    >
+      <span style="font-weight:bold">Bold</span> text which has
+      <span style="font-style:italic">italics</span> and
+      <span style="text-decoration:underline">underlines</span>
+    </p>
+    <cite
+      id="cite:{28216e73-1f0a-05fd-25c5-a04844147e70}{16}"
+      style="font-size:9pt;color:#595959;margin-top:0pt;margin-bottom:0pt"
+      >Citation</cite
+    >
+  </body>
+</html>
+```
+
+<p style="margin-top:0pt;margin-bottom:0pt">
+    <span style="font-weight:bold">Bold</span> text which has
+    <span style="font-style:italic">italics</span> and
+    <span style="text-decoration:underline">underlines</span>
+</p>
+<cite
+    style="font-size:9pt;color:#595959;margin-top:0pt;margin-bottom:0pt"
+    >Citation
+</cite>
+
+![Initial red-black tree](structureTree/split.ts/1.1-initial.svg)
+
+### 1.1.1 Split the final `StructureNode`
+
+This test splits the `StructureNode` which corresponds to the `cite` tag.
+
+The first `StructureNode` will contain: `{!cite} Citat`
+
+The second `StructureNode` will contain: `ion`
+
+![Test 1.1.1 after splitting the `StructureNode`](structureTree/split.ts/1.1.1-final.svg)
+
+### 1.1.2 Split the first `StructureNode`
+
+This test splits the `StructureNode` which corresponds to the `p` tag.
+
+The first `StructureNode` will contain: `**Bold** text which`
+
+The second `StructureNode` will contain: `[ion]( has _italics_ and {text-decoration:underline}underlines{text-decoration:underline})`
+
+![Test 1.1.2 after splitting the `StructureNode`](structureTree/split.ts/1.1.2-final.svg)
