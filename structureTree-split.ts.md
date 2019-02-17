@@ -7,10 +7,11 @@ This module provides the `splitStructure`, which splits a `StructureNode` into t
   - [1.1 Splitting a populated `StructureNode`](#11-splitting-a-populated-structurenode)
     - [1.1.1 Split the final `StructureNode`](#111-split-the-final-structurenode)
     - [1.1.2 Split the first `StructureNode`](#112-split-the-first-structurenode)
+  - [1.2 Splitting the end of a `StructureNode`](#12-splitting-the-end-of-a-structurenode)
+    - [1.2.1 Create a new `StructureNode` after the final `StructureNode`](#121-create-a-new-structurenode-after-the-final-structurenode)
+    - [1.2.2 Create a new `StructureNode` after the first `StructureNode`](#122-create-a-new-structurenode-after-the-first-structurenode)
 
 # 1. Tests
-
-## 1.1 Splitting a populated `StructureNode`
 
 The following two tests use the OneNote HTML from `parser/parser.test.ts`, from test [1.06 Multiple text tags](parser-parser.ts#106-multiple-text-tags).
 
@@ -51,6 +52,8 @@ The following two tests use the OneNote HTML from `parser/parser.test.ts`, from 
 
 ![Initial red-black tree](structureTree/split.ts/1.1-initial.svg)
 
+## 1.1 Splitting a populated `StructureNode`
+
 ### 1.1.1 Split the final `StructureNode`
 
 This test splits the `StructureNode` which corresponds to the `cite` tag.
@@ -70,3 +73,19 @@ The first `StructureNode` will contain: `**Bold** text which`
 The second `StructureNode` will contain: `[ion]( has _italics_ and {text-decoration:underline}underlines{text-decoration:underline})`
 
 ![Test 1.1.2 after splitting the `StructureNode`](structureTree/split.ts/1.1.2-final.svg)
+
+## 1.2 Splitting the end of a `StructureNode`
+
+These tests should create new empty `StructureNode`s.
+
+### 1.2.1 Create a new `StructureNode` after the final `StructureNode`
+
+This produces the same red-black tree as [1.1.1 Split the final `StructureNode`](#11-splitting-a-populated-structurenode). However, `node 5` has `length: 0`, and `node 3` has `length: 16`.
+
+![Test 1.2.1 after splitting the `StructureNode`](structureTree/split.ts/1.1.1-final.svg)
+
+### 1.2.2 Create a new `StructureNode` after the first `StructureNode`
+
+This produces the same red-black tree as [1.1.2 Split the first `StructureNode`](#112-split-the-first-structurenode). However, `node 5` has `length: 0`, and `node 1` has `length: 102`.
+
+![Test 1.2.2 after splitting the `StructureNode`](structureTree/split.ts/1.1.2-final.svg)
