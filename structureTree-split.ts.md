@@ -13,6 +13,10 @@ This module provides the `splitStructure`, which splits a `StructureNode` into t
   - [1.3 Converts the empty `StructureNode` into a `<br />` tag, and removes the paired end tag](#13-converts-the-empty-structurenode-into-a-br--tag-and-removes-the-paired-end-tag)
     - [1.3.1 Test 1](#131-test-1)
     - [1.3.2 Test 2](#132-test-2)
+  - [1.4 Inserts an empty `<br />` tag after the existing `<br />` tag](#14-inserts-an-empty-br--tag-after-the-existing-br--tag)
+    - [1.4.1 Test 1](#141-test-1)
+    - [1.4.2 Test 2](#142-test-2)
+  - [1.5 Reducer test](#15-reducer-test)
 
 # 1. Tests
 
@@ -102,3 +106,17 @@ The initial page for this test is based on the expected page from [Test 1.2.1](#
 ### 1.3.2 Test 2
 
 The initial page for this test is based on the expected page from [Test 1.2.2](#122-create-a-new-structurenode-after-the-first-structurenode).
+
+## 1.4 Inserts an empty `<br />` tag after the existing `<br />` tag
+
+### 1.4.1 Test 1
+
+The initial page for this test is based on the expected page from [Test 1.3.1](#131-test-1).
+
+### 1.4.2 Test 2
+
+The initial page for this test is based on the expected page from [Test 1.3.2](#132-test-1).
+
+## 1.5 Reducer test
+
+This test is based on [1.1.2 Split the first `StructureNode`](#112-split-the-first-structurenode) - however it also tests that the reducer works. 
